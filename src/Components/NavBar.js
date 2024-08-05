@@ -3,13 +3,14 @@ import React, { useState } from "react";
 import Logo from './Assets/azul.png'
 import { Link } from "react-router-dom";
 import { ArrowRightAltSharp, CloseTwoTone, CropSharp, CropSquareSharp, KeyboardArrowRight } from "@mui/icons-material";
+
 import SegmentIcon from '@mui/icons-material/Segment';
 export default function NavBar({ screenHeight }) {
     const [open, setOpen] = useState(false)
     return (
         <>
             <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none', xs: 'none' }, flexDirection: 'row', justifyContent: 'space-around', background: 'transparent', position: 'absolute', top: 0, width: '100%', zIndex: 9999, height: '100px', alignItems: 'center' }}>
-                <Box sx={{ width: { xl: '30%', lg: '26%', md: '26%', }, display: 'flex', justifyContent: 'center' }}>
+                <Box sx={{ width: { xl: '15%', lg: '26%', md: '26%', }, display: 'flex', justifyContent: 'center' }}>
                     <img src={Logo} height={50} width={180} />
                 </Box>
 

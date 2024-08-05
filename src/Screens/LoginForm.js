@@ -50,7 +50,7 @@ const AntSwitch = styled(Switch)(({ theme }) => ({
 
 
 
-function LoginForm({ screenHeight }) {
+function LoginForm({ screenHeight,setUser }) {
 
     const [checked, setChecked] = useState(true);
 
@@ -101,7 +101,9 @@ function LoginForm({ screenHeight }) {
 
                         <Box>
                             <button
-
+                                onClick={()=>{
+                                    setUser(true)
+                                }}
                                 style={{
                                     width: '100%',
                                     borderRadius: '25px',

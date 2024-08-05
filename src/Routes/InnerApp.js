@@ -13,10 +13,14 @@ import WhoWeAre from '../Screens/WhoWeAre';
 import ContactUs from '../Screens/ContactUs';
 import AboutUs from '../Screens/AboutUs';
 import FAQs from '../Screens/FAQs';
+import WhatsApp from '../Components/Assets/Whatsapp.png'
 
-function InnerApp() {
+function InnerApp({setUser}) {
     const [screenHeight, setScreenHeight] = useState(window.innerHeight)
-
+    const phoneNumber = '+923052908890'; // Replace with your phone number
+    const message = ''; // Optional pre-filled message
+  
+    const whatsappLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
     return (
         <div style={{ margin: '0px', padding: '0px', position: "relative" }}>
@@ -28,7 +32,7 @@ function InnerApp() {
                 <Route element={<AboutUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/AboutUs' />
                 <Route element={<FAQs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/FAQs' />
                 <Route element={<SignUpForm screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/Signup' />
-                <Route element={<LoginForm screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/Login' />
+                <Route element={<LoginForm setUser={setUser} screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/Login' />
             </Routes>
 
 
@@ -36,6 +40,9 @@ function InnerApp() {
             </Box>
 
             <Box sx={{ width: '250px', height: '250px', position: 'fixed', top: '60%', right: '30%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.03',zIndex:-1 }}>
+            </Box>
+            <Box sx={{  position: 'fixed', bottom: '3%', left: '3%',zIndex:9999 }}>
+               <a href={whatsappLink} target="_blank" rel="noopener noreferrer"> <img src={WhatsApp} height={60} width={60} /> </a>
             </Box>
         </div>
     );
