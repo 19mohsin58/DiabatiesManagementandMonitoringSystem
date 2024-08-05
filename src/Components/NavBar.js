@@ -35,7 +35,7 @@ return(
         </Link>
 
         <Link style={{textDecoration:'none'}} to={'/Login'}>
-            <button style={{padding:'15px 25px', background:'#001B58', color:'#fff', borderRadius:'40px', border:'none', cursor:'pointer',display:'flex', alignItems:'center',gap:'5px' }}><Typography sx={{fontSize:'14px'}}>Sign In</Typography> <KeyboardArrowRight sx={{width:'0.8em'}} /></button>
+            <button style={{padding:'9px 25px', background:'#001B58', color:'#fff', borderRadius:'40px', border:'none', cursor:'pointer',display:'flex', alignItems:'center',gap:'5px' }}><Typography sx={{fontSize:'14px'}}>Sign In</Typography> <KeyboardArrowRight sx={{width:'0.8em'}} /></button>
         </Link>
     </Box>
 </Box>
