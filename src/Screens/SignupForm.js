@@ -160,15 +160,15 @@ const languages_list = [
 function Registration({ setSteps }) {
     return (
         <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
-            <div style={{ display: 'flex', flexDirection: 'row', gap: '10px', width: '76.4%', alignItems:'center'}}>
-                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:'10px' }}><CircleIcon sx={{width:'0.3em'}} /> Registro</Typography>
-                <Typography sx={{display: 'flex',  alignItems:'center' }}>- - - <KeyboardArrowRight sx={{width:'0.8em'}} /> Information Personal</Typography>
-                <Typography sx={{display: 'flex',  alignItems:'center' }}>- - - <KeyboardArrowRight sx={{width:'0.8em'}} /> Confirmation Coreo</Typography>
-            </div>
+            <Box sx={{ display: 'flex', flexDirection: 'row', gap: {xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'2px'}, width: {xl:'76.4%', lg:'76.4%', md:'76.4%', sm:'76.4%', xs:'96%'}, alignItems:'center',}}>
+                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap: {xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'2px'},fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}><CircleIcon sx={{width:'0.3em'}} /> Registro</Typography>
+                <Typography sx={{display: 'flex',  alignItems:'center',fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}>- - - <KeyboardArrowRight sx={{width:'0.8em'}} /> Information Personal</Typography>
+                <Typography sx={{display: 'flex',  alignItems:'center',fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}>- - - <KeyboardArrowRight sx={{width:'0.8em'}} /> Confirmation Coreo</Typography>
+            </Box>
 
             <Box sx={{ width: '76.4%', }} >
-                <Typography sx={{ color: '#001B58', fontSize: '1.7vw', marginBottom: '8px', fontWeight: 'bold' }}>Register for an Account</Typography>
-                <Typography sx={{ color: '#001B58', fontSize: '1vw' }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
+                <Typography sx={{ color: '#001B58', fontSize: {xl:'30px', lg:'28px', md:'25px',sm:'20px',xs:'20px'}, marginBottom: '8px', fontWeight: 'bold' }}>Register for an Account</Typography>
+                <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'13px',xs:'13px'} }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
             </Box>
 
             <Box sx={{ width: '76.4%', display: 'flex', flexDirection: 'column', gap: '15px' }}>
@@ -196,17 +196,17 @@ function Registration({ setSteps }) {
 
                 <Box sx={{ display: 'flex', flexDirection: 'row', gap: '1rem', alignItems: 'center' }}>
                     <input type="checkbox" sx={{ outline: 'none', border: 'none', width: '15px' }} />
-                    <Typography sx={{ color: '#001B58', fontSize: '1vw' }}> Agree with our <a style={{ color: '#0065D7' }}>Privacy</a>, <a style={{ color: '#0065D7' }}>Legal Notice</a>, <a style={{ color: '#0065D7' }}>Cookies Policy</a>.</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'13px',xs:'13px'} }}> Agree with our <a style={{ color: '#0065D7' }}>Privacy</a>, <a style={{ color: '#0065D7' }}>Legal Notice</a>, <a style={{ color: '#0065D7' }}>Cookies Policy</a>.</Typography>
                 </Box>
 
                 <Box sx={{ display: 'flex', flexDirection: 'row', gap: '1rem', alignItems: 'center' }}>
                     <input type="checkbox" sx={{ outline: 'none', border: 'none', width: '15px' }} />
-                    <Typography sx={{ color: '#001B58', fontSize: '1vw' }}> I confirm that I am a holder of <a style={{ color: '#0065D7' }}>Euro Account</a> from which I'll send the payments (Otherwise exchange will not be possible).</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'13px',xs:'13px'} }}> I confirm that I am a holder of <a style={{ color: '#0065D7' }}>Euro Account</a> from which I'll send the payments (Otherwise exchange will not be possible).</Typography>
                 </Box>
 
                 <Box sx={{ display: 'flex', flexDirection: 'row', gap: '1rem', alignItems: 'center' }}>
                     <input type="checkbox" sx={{ outline: 'none', border: 'none', width: '15px' }} />
-                    <Typography sx={{ color: '#001B58', fontSize: '1vw' }}> I wish to receive commercial communications about <a style={{ color: '#0065D7' }}>Cococambios Services</a>.</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'13px',xs:'13px'} }}> I wish to receive commercial communications about <a style={{ color: '#0065D7' }}>Cococambios Services</a>.</Typography>
                 </Box>
 
                 <Box>
@@ -228,7 +228,7 @@ function Registration({ setSteps }) {
                 </Box>
 
                 <Box sx={{ width: '100%', textAlign: 'center' }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '1vw' }}> Already have account? <Link to={'/Login'} style={{ color: '#0065D7', textDecoration:'none' }}>Login</Link>.</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'13px',xs:'13px'} }}> Already have account? <Link to={'/Login'} style={{ color: '#0065D7', textDecoration:'none' }}>Login</Link>.</Typography>
                 </Box>
             </Box>
 
@@ -254,15 +254,15 @@ function PersonalInfo({ setSteps }) {
 
     return (
         <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
-           <div style={{ display: 'flex', flexDirection: 'row', gap: '10px', width: '76.4%', alignItems:'center'}}>
-                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:'10px' }}><CheckBox sx={{width:'1em'}} /> Registro</Typography>
-                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:'10px' }}> <CircleIcon sx={{width:'0.3em'}} /> Information Personal</Typography>
-                <Typography sx={{display: 'flex',  alignItems:'center' }}>- - - <KeyboardArrowRight sx={{width:'0.8em'}} /> Confirmation Coreo</Typography>
-            </div>
+           <Box sx={{ display: 'flex', flexDirection: 'row', gap: {xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'5px'}, width: {xl:'76.4%', lg:'76.4%', md:'76.4%', sm:'76.4%', xs:'96%'}, alignItems:'center'}}>
+                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:{xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'5px'},fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}><CheckBox sx={{width:'1em'}} /> Registro</Typography>
+                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:{xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'5px'},fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}> <CircleIcon sx={{width:'0.3em'}} /> Information Personal</Typography>
+                <Typography sx={{display: 'flex',  alignItems:'center', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'}}}>- - - <KeyboardArrowRight sx={{width:'0.8em'}} /> Confirmation Coreo</Typography>
+            </Box>
 
             <Box sx={{ width: '76.4%', }} >
-                <Typography sx={{ color: '#001B58', fontSize: '1.7vw', marginBottom: '8px', fontWeight: 'bold' }}>Information Personal</Typography>
-                <Typography sx={{ color: '#001B58', fontSize: '1vw' }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
+                <Typography sx={{ color: '#001B58', fontSize: {xl:'30px', lg:'28px', md:'25px',sm:'20px',xs:'20px'}, marginBottom: '8px', fontWeight: 'bold' }}>Information Personal</Typography>
+                <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
             </Box>
 
             <Box sx={{ width: '76.4%', display: 'flex', flexDirection: 'column', gap: '15px' }}>
@@ -702,15 +702,15 @@ function FinalStep() {
     };
     return (
         <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
-             <div style={{ display: 'flex', flexDirection: 'row', gap: '10px', width: '76.4%', alignItems:'center'}}>
-                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:'10px' }}><CheckBox sx={{width:'1em'}} /> Registro</Typography>
-                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:'10px' }}> <CheckBox sx={{width:'1em'}} /> Information Personal</Typography>
-                <Typography sx={{color: '#0065D7', display: 'flex',  alignItems:'center', gap:'10px' }}>{code.length === 6 ? <CheckBox sx={{width:'1em'}} /> : <> - - - <KeyboardArrowRight sx={{width:'0.8em'}} />  <CircleIcon sx={{width:'0.3em'}} /></> } Confirmation Coreo</Typography>
-            </div>
+             <Box sx={{ display: 'flex', flexDirection: 'row', gap: {xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'5px'}, width: {xl:'76.4%', lg:'76.4%', md:'76.4%', sm:'76.4%', xs:'96%'}, alignItems:'center'}}>
+                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center',gap:{xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'5px'},fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}><CheckBox sx={{width:'1em'}} /> Registro</Typography>
+                <Typography sx={{ color: '#0065D7',display: 'flex',  alignItems:'center', gap:{xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'5px'},fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}> <CheckBox sx={{width:'1em'}} /> Information Personal</Typography>
+                <Typography sx={{color: '#0065D7', display: 'flex',  alignItems:'center', gap:{xl:'10px', lg:'10px',md:'10px', sm:'10px',xs:'5px'},fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'11px',xs:'10px'} }}>{code.length === 6 ? <CheckBox sx={{width:'1em'}} /> : <> - - - <KeyboardArrowRight sx={{width:'0.8em'}} />  <CircleIcon sx={{width:'0.3em'}} /></> } Confirmation Coreo</Typography>
+            </Box>
 
             <Box sx={{ width: '76.4%', }} >
-                <Typography sx={{ color: '#001B58', fontSize: '1.7vw', marginBottom: '8px', fontWeight: 'bold' }}>Confirmation de Coreo</Typography>
-                <Typography sx={{ color: '#001B58', fontSize: '1vw' }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
+                <Typography sx={{ color: '#001B58', fontSize:  {xl:'30px', lg:'28px', md:'25px',sm:'20px',xs:'20px'}, marginBottom: '8px', fontWeight: 'bold' }}>Confirmation de Coreo</Typography>
+                <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'13px',xs:'13px'} }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
             </Box>
             <div style={{ display: 'flex', justifyContent: 'space-between', width: '76.4%' }}>
                 {[...Array(6)].map((_, index) => (
@@ -756,7 +756,7 @@ function FinalStep() {
             </Box>
 
             <Box sx={{ width: '100%', textAlign: 'center' }}>
-                <Typography sx={{ color: '#001B58', fontSize: '1vw' }}> Did'nt Recieve any code? <a style={{ color: '#0065D7' }}>Send Code</a>.</Typography>
+                <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'13px',xs:'13px'}}}> Did'nt Recieve any code? <a style={{ color: '#0065D7' }}>Send Code</a>.</Typography>
             </Box>
         </Box>
     )
@@ -769,17 +769,17 @@ function SignUpForm({screenHeight, setScreenHeight}) {
     const [steps, setSteps] = useState(1)
     return (
         <Box style={{ width: '100%', display: 'flex', }}>
-            <div style={{ width: '65%', paddingTop: '7rem' }}>
+            <Box sx={{ width: {xl:'65%', lg:'65%', md:'60%',sm:'100%', xs:'100%'}, paddingTop: {xl:'7rem', lg:'7rem', md:'7rem', sm:'1rem', xs:'1rem'} }}>
                 {
                     steps === 1 ? <Registration steps={steps} setSteps={setSteps} formData={formData} setFormData={setFormData} /> :
                         steps === 2 ? <PersonalInfo steps={steps} setSteps={setSteps} formData={formData} setFormData={setFormData} /> :
                             steps === 3 && <FinalStep steps={steps} setSteps={setSteps} formData={formData} setFormData={setFormData} />
 
                 }
-            </div>
-            <div style={{ width: '34%', display: 'flex', flexDirection: 'column', justifyContent: 'center', height: screenHeight }}>
+            </Box>
+            <Box sx={{ width: {xl:'34%', lg:'34%', md:'39%',}, display: {xl:'flex', lg:'flex', md :'flex', sm:'none', xs:'none'}, flexDirection: 'column', justifyContent: 'center', height: screenHeight }}>
                 <Slider screenHeight={screenHeight} />
-            </div>
+            </Box>
         </Box>
 
     )

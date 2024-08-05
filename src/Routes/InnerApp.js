@@ -20,7 +20,7 @@ function InnerApp() {
 
     return (
         <div style={{ margin: '0px', padding: '0px', position: "relative" }}>
-            <NavBar />
+            <NavBar screenHeight={screenHeight} />
             <Routes>
                 <Route element={<Home screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/' />
                 <Route element={<WhoWeAre screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/WhoWeAre' />
@@ -32,10 +32,10 @@ function InnerApp() {
             </Routes>
 
 
-            <Box sx={{ width: '100px', height: '100px', position: 'fixed', top: '20%', left: '2%', backgroundColor: '#FFCA49', borderRadius: '50%', opacity: '0.1' }}>
+            <Box sx={{ width: '100px', height: '100px', position: 'fixed', top: '20%', left: '2%', backgroundColor: '#FFCA49', borderRadius: '50%', opacity: '0.1', zIndex:-1 }}>
             </Box>
 
-            <Box sx={{ width: '250px', height: '250px', position: 'fixed', top: '60%', right: '30%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.03' }}>
+            <Box sx={{ width: '250px', height: '250px', position: 'fixed', top: '60%', right: '30%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.03',zIndex:-1 }}>
             </Box>
         </div>
     );

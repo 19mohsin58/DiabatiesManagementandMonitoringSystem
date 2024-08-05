@@ -62,13 +62,13 @@ function LoginForm({ screenHeight }) {
 
     return (
         <Box style={{ width: '100%', display: 'flex', }}>
-            <div style={{ width: '65%', paddingTop: '9rem' }}>
+            <Box sx={{ width: {xl:'65%', lg:'65%', md:'60%',sm:'100%', xs:'100%'}, paddingTop: {xl:'9rem', lg:'8rem', md:'7rem', sm:'3.5rem', xs:'3.5rem'} }}>
                 <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
 
 
                     <Box sx={{ width: '76.4%', }} >
-                        <Typography sx={{ color: '#001B58', fontSize: '1.7vw', marginBottom: '8px', fontWeight: 'bold' }}>Sign In</Typography>
-                        <Typography sx={{ color: '#001B58', fontSize: '1vw' }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: {xl:'30px', lg:'28px', md:'25px',sm:'25px',xs:'25px'}, marginBottom: '8px', fontWeight: 'bold' }}>Sign In</Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'14px',xs:'14px'} }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
                     </Box>
 
                     <Box sx={{ width: '76.4%', display: 'flex', flexDirection: 'column', gap: '15px' }}>
@@ -116,18 +116,18 @@ function LoginForm({ screenHeight }) {
                         </Box>
 
                         <Box sx={{ width: '100%', textAlign: 'center' }}>
-                            <Typography sx={{ color: '#001B58', fontSize: '1vw' }}> Don't Have an Account yet? <Link to={'/Signup'} style={{ color: '#0065D7', textDecoration: 'none' }}>Open an Account</Link>.</Typography>
+                            <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'14px',xs:'14px'} }}> Don't Have an Account yet? <Link to={'/Signup'} style={{ color: '#0065D7', textDecoration: 'none' }}>Open an Account</Link>.</Typography>
                         </Box>
                     </Box>
 
 
                 </Box>
-            </div>
+            </Box>
 
 
-            <div style={{ width: '34%', display: 'flex', flexDirection: 'column', justifyContent: 'center', height: screenHeight }}>
+            <Box sx={{ width: {xl:'34%', lg:'34%', md:'39%',}, display: {xl:'flex', lg:'flex', md :'flex', sm:'none', xs:'none'}, flexDirection: 'column', justifyContent: 'center', height: screenHeight }}>
                 <Slider screenHeight={screenHeight} />
-            </div>
+            </Box>
         </Box>
     )
 }
