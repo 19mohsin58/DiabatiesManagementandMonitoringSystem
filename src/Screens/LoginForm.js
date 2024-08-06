@@ -2,7 +2,7 @@ import React, { useRef, useState } from "react";
 import { Autocomplete, Box, InputAdornment, TextField, Typography } from "@mui/material";
 import Slider from "../Components/Slider";
 import Switch from '@mui/material/Switch';
-import { Link } from "react-router-dom";
+import { Link, useNavigate, useNavigation } from "react-router-dom";
 import { styled } from '@mui/material/styles';
 
 const AntSwitch = styled(Switch)(({ theme }) => ({
@@ -58,7 +58,7 @@ function LoginForm({ screenHeight,setUser }) {
         setChecked(event.target.checked);
     };
 
-    
+    const navigate = useNavigate()
 
     return (
         <Box style={{ width: '100%', display: 'flex', }}>
@@ -102,7 +102,9 @@ function LoginForm({ screenHeight,setUser }) {
                         <Box>
                             <button
                                 onClick={()=>{
+
                                     setUser(true)
+                                    navigate('/User_Start')
                                 }}
                                 style={{
                                     width: '100%',
