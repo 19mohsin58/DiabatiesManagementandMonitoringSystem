@@ -159,7 +159,7 @@ function Start() {
 
 
             <Box sx={{
-                width: "48%", marginTop: "1.5rem", display: 'flex',
+                width: {xl:'47.2%', lg:'48%', md:'48%'}, marginTop: "1.5rem", display: 'flex',
                 flexDirection: 'column',
                 gap: '15px',
             }}>
@@ -182,6 +182,8 @@ function Start() {
                     backgroundColor: '#E6F1FF', padding: '16px', borderRadius: '8px', display: 'flex',
                     flexDirection: 'column',
                     gap: '15px',
+                    // justifyContent:'center',
+                    // height:'100%',
                 }}>
                     <Typography variant="h5" sx={{ fontWeight: 'bold', color: '#001B58', }}>Update your profile picture.</Typography>
                     <Typography sx={{ color: 'GrayText', fontSize: '13px' }}>

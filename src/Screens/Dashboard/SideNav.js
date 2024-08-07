@@ -81,7 +81,7 @@ function SideNav({ screen, setScreen, screenHeight }) {
 
 
                 <Link 
-                to={'/WhoWeAre'} 
+                to={'/History'} 
                 onClick={()=>{
                     setScreen('history')
                 }}
@@ -101,7 +101,7 @@ function SideNav({ screen, setScreen, screenHeight }) {
 
 
                 <Link 
-                to={'/WhoWeAre'} 
+                to={'/My_Account'} 
                 onClick={()=>{
                     setScreen('myaccount')
                 }}

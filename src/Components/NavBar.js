@@ -14,7 +14,7 @@ export default function NavBar({ screenHeight }) {
                     <img src={Logo} height={50} width={180} />
                 </Box>
 
-                <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none' }, flexDirection: 'row', justifyContent: 'space-between', background: 'transparent', width: { xl: '40%', lg: '43%', md: '43.5%' } }}>
+                <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none' }, flexDirection: 'row', justifyContent: 'space-between', background: 'transparent', width: { xl: '40%', lg: '40%', md: '43.5%' } }}>
                     <Link to={'/'} style={{ color: '#000', textDecoration: 'none' }}>
                         <Typography>Start</Typography>
                     </Link>

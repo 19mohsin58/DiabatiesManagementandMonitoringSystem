@@ -8,6 +8,8 @@ import { Route, Routes, useNavigate } from "react-router-dom";
 import Start from "./Start";
 import WhatsApp from '../../Components/Assets/Whatsapp.png'
 import Transaction from "./Trasaction";
+import MyAccount from "./MyAccounts";
+import History from "./History";
 
 function Header({ screenHeight, setScreen }) {
     const navigate = useNavigate()
@@ -77,6 +79,8 @@ function Dashboard() {
                 <Routes>
                     <Route element={<Start />} path="/User_Start" />
                     <Route element={<Transaction screenHeight={screenHeight} />} path="/New_Transaction" />
+                    <Route element={<MyAccount screenHeight={screenHeight}  />} path="/My_Account" />
+                    <Route element={<History screenHeight={screenHeight}  />} path="/History" />
                 </Routes>
 
             </Box>
