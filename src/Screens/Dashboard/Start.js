@@ -16,6 +16,7 @@ import {
     Tooltip,
     Legend
 } from 'chart.js';
+import { useNavigate } from "react-router-dom";
 
 ChartJS.register(
     CategoryScale,
@@ -77,6 +78,8 @@ const LineChart = () => {
 export {LineChart}
 
 function Start() {
+    const navigate = useNavigate()
+
     return (
         <Box sx={{ width: '94.5%', display: 'flex', flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', }}>
             <Box sx={{
@@ -106,7 +109,11 @@ function Start() {
                     To start using the Services of Cococambios, you first need to verify your provided email address. A code was sent to your email
                     address when you registered with us you will have to provide us that code. If you have not recived this code, then you can simply request for another one during the verification process.
                 </Typography>
-                <button style={{ background: '#f5c158', border: 'none', padding: '10px 15px', color: "#001B58", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
+                <button 
+                  onClick={()=>{
+                    navigate('/EmailVerification')
+                }}
+                style={{ background: '#f5c158', border: 'none', padding: '10px 15px', color: "#001B58", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
             </Box>
             <Box sx={{
                 width: "45%",
@@ -135,7 +142,11 @@ function Start() {
                     To start using the Services of Cococambios, you first need to verify your Identity. A code was sent to your email
                     address when you registered with us you will have to provide us that code. If you have not recived this code, then you can simply request for another one during the verification process.
                 </Typography>
-                <button style={{ background: '#0065D7', border: 'none', padding: '10px 15px', color: "#fff", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
+                <button
+                onClick={()=>{
+                    navigate('/IdentityVerification')
+                }}
+                style={{ background: '#0065D7', border: 'none', padding: '10px 15px', color: "#fff", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
             </Box>
             <Box sx={{
                 width: "45%",

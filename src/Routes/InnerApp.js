@@ -41,7 +41,7 @@ function InnerApp({setUser}) {
 
             <Box sx={{ width: '250px', height: '250px', position: 'fixed', top: '60%', right: '30%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.03',zIndex:-1 }}>
             </Box>
-            <Box sx={{  position: 'fixed', bottom: '3%', left: '3%',zIndex:9999 }}>
+            <Box sx={{  position: 'fixed', bottom: '3%', left: '2%',zIndex:9999 }}>
                <a href={whatsappLink} target="_blank" rel="noopener noreferrer"> <img src={WhatsApp} height={60} width={60} /> </a>
             </Box>
         </div>

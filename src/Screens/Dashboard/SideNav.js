@@ -1,14 +1,14 @@
 import { Box, Typography } from "@mui/material";
 import { useState } from "react";
 import Logo from '../../Components/Assets/azul.png'
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { AssessmentOutlined, ContentPasteSearch, CurrencyExchange, LogoutOutlined, SettingsOutlined, SupervisorAccountOutlined, Timeline } from "@mui/icons-material";
 import currency from '../../Components/Assets/Currency.png'
 
 function SideNav({ screen, setScreen, screenHeight }) {
 
     const [show, setShow] = useState(false)
-
+    const navigate = useNavigate()
 
     return (
         <Box sx={{
@@ -177,7 +177,9 @@ function SideNav({ screen, setScreen, screenHeight }) {
                 }}>
                     <img src={currency} width={100} height={70} />
                     <p style={{ textAlign: 'center', fontSize: '9px', fontFamily: 'sans-serif', color: 'GrayText' }}>Let's start<br />exchanging currencies!</p>
-                    <button style={{ background: '#0065D7', color: '#fff', border: 'none', borderRadius: '20px', padding: '10px', width: '70%' }}>Get Started</button>
+                    <button onClick={()=>{
+                        navigate('/AddBankAccount')
+                    }} style={{ background: '#0065D7', color: '#fff', border: 'none', borderRadius: '20px', padding: '10px', width: '70%', cursor:'pointer' }}>Get Started</button>
                 </Box>
             </Box>
         </Box>

@@ -10,6 +10,9 @@ import WhatsApp from '../../Components/Assets/Whatsapp.png'
 import Transaction from "./Trasaction";
 import MyAccount from "./MyAccounts";
 import History from "./History";
+import AddBankAccount from "./AddBankAccount";
+import IdentityVerification from "./IdentityVerification";
+import EmailVerification from "./EmailVerification";
 
 function Header({ screenHeight, setScreen }) {
     const navigate = useNavigate()
@@ -81,6 +84,9 @@ function Dashboard() {
                     <Route element={<Transaction screenHeight={screenHeight} />} path="/New_Transaction" />
                     <Route element={<MyAccount screenHeight={screenHeight}  />} path="/My_Account" />
                     <Route element={<History screenHeight={screenHeight}  />} path="/History" />
+                    <Route element={<AddBankAccount screenHeight={screenHeight} />} path="AddBankAccount" />
+                    <Route element={<IdentityVerification screenHeight={screenHeight} />} path="IdentityVerification" />
+                    <Route element={<EmailVerification screenHeight={screenHeight} />} path="EmailVerification" />
                 </Routes>
 
             </Box>
