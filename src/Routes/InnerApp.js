@@ -15,7 +15,7 @@ import AboutUs from '../Screens/AboutUs';
 import FAQs from '../Screens/FAQs';
 import WhatsApp from '../Components/Assets/Whatsapp.png'
 
-function InnerApp({setUser}) {
+function InnerApp({setUser,screenSize}) {
     const [screenHeight, setScreenHeight] = useState(window.innerHeight)
     const phoneNumber = '+923052908890'; // Replace with your phone number
     const message = ''; // Optional pre-filled message
@@ -26,7 +26,7 @@ function InnerApp({setUser}) {
         <div style={{ margin: '0px', padding: '0px', position: "relative" }}>
             <NavBar screenHeight={screenHeight} />
             <Routes>
-                <Route element={<Home screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/' />
+                <Route element={<Home screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize}/>} path='/' />
                 <Route element={<WhoWeAre screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/WhoWeAre' />
                 <Route element={<ContactUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/ContactUs' />
                 <Route element={<AboutUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/AboutUs' />
@@ -36,8 +36,8 @@ function InnerApp({setUser}) {
             </Routes>
 
 
-            <Box sx={{ width: '100px', height: '100px', position: 'fixed', top: '20%', left: '2%', backgroundColor: '#FFCA49', borderRadius: '50%', opacity: '0.1', zIndex:-1 }}>
-            </Box>
+            {/* <Box sx={{ width: '100px', height: '100px', position: 'fixed', top: '20%', left: '2%', backgroundColor: '#FFCA49', borderRadius: '50%', opacity: '0.1', zIndex:-1 }}>
+            </Box> */}
 
             <Box sx={{ width: '250px', height: '250px', position: 'fixed', top: '60%', right: '30%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.03',zIndex:-1 }}>
             </Box>
