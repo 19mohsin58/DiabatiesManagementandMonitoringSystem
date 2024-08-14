@@ -60,8 +60,8 @@ function Header({ screenHeight, setScreen }) {
     )
 }
 
-function Dashboard({screenSize}) {
-    const [screenHeight, setScreenHeight] = useState(window.innerHeight)
+function Dashboard({screenSize,setScreenHeight,screenHeight}) {
+    
    
     const phoneNumber = '+923052908890'; // Replace with your phone number
     const message = ''; // Optional pre-filled message

@@ -14,9 +14,11 @@ import ContactUs from '../Screens/ContactUs';
 import AboutUs from '../Screens/AboutUs';
 import FAQs from '../Screens/FAQs';
 import WhatsApp from '../Components/Assets/Whatsapp.png'
+import LandingPage from '../Screens/LandingPage';
 
-function InnerApp({setUser,screenSize}) {
-    const [screenHeight, setScreenHeight] = useState(window.innerHeight)
+function InnerApp({setUser,screenSize,screenHeight,setScreenHeight}) {
+    
+
     const phoneNumber = '+923052908890'; // Replace with your phone number
     const message = ''; // Optional pre-filled message
   
@@ -26,7 +28,7 @@ function InnerApp({setUser,screenSize}) {
         <div style={{ margin: '0px', padding: '0px', position: "relative" }}>
             <NavBar screenHeight={screenHeight} />
             <Routes>
-                <Route element={<Home screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize}/>} path='/' />
+                <Route element={<LandingPage screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize}/>} path='/' />
                 <Route element={<WhoWeAre screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/WhoWeAre' />
                 <Route element={<ContactUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/ContactUs' />
                 <Route element={<AboutUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/AboutUs' />

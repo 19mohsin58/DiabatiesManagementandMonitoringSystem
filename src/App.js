@@ -11,9 +11,12 @@ import Dashboard from './Screens/Dashboard/Dashboard';
 function App() {
   const [user, setUser] = useState(false)
   const [screenSize, setScreenSize] = useState(window.innerWidth)
+  const [screenHeight, setScreenHeight] = useState(window.innerHeight)
+
   useEffect(()=>{
     const handleResize = () => {
         setScreenSize(window.innerWidth);
+        setScreenHeight(window.innerHeight)
     };
 
     window.addEventListener('resize', handleResize);
@@ -27,9 +30,9 @@ function App() {
     <Router>
       {
         user ? 
-        <Dashboard screenSize={screenSize} />
+        <Dashboard screenSize={screenSize} screenHeight={screenHeight} />
         :
-        <InnerApp setUser={setUser} screenSize={screenSize} />
+        <InnerApp screenHeight={screenHeight} setScreenHeight={setScreenHeight} setUser={setUser} screenSize={screenSize} />
       }
     </Router>
   );
