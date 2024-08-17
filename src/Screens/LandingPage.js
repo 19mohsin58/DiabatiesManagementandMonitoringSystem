@@ -5,6 +5,7 @@ import { Box } from "@mui/material";
 import WhatWeDo from "./WhatWeDo";
 import Customer from "./Customer";
 import AboutUs from "./AboutUs";
+import FAQs from "./FAQs";
 
 
 
@@ -16,6 +17,7 @@ function LandingPage({ screenHeight, screenSize }) {
             <WhatWeDo screenHeight={screenHeight} screenSize={screenSize} />
             <Customer screenHeight={screenHeight} screenSize={screenSize} />
             <AboutUs screenHeight={screenHeight} screenSize={screenSize} />
+            <FAQs screenHeight={screenHeight} screenSize={screenSize}/>
         </Box>
     )
 }

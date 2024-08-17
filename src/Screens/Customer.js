@@ -75,7 +75,7 @@ function Customer({ screenSize }) {
       };
     return (
         <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative', marginTop: '2rem' }}>
-            <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: '-7%', left: '6%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
+            <Box sx={{ width: '180px', height: '180px', position: 'absolute', top:{xl:'-7%', lg:'-7%', md:'-7%', sm:'0%', xs:'0%'}, left: {xl:'6%', lg:'6%', md:'6%', sm:'3%', xs:'3%'}, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
             </Box>
 
             <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
@@ -110,7 +110,7 @@ function Customer({ screenSize }) {
                     }
                 </Box>
 
-                <Box sx={{ width: '89%', display: 'flex', justifyContent: 'flex-end', gap: '1rem' }}>
+                <Box sx={{ width: '89%', display: 'flex', justifyContent: {xl:'flex-end', lg:'flex-end', md:'flex-end', sm:'flex-end', xs:'center'}, gap: '1rem' }}>
                     <button onClick={handleScrollRight} style={{ padding: '10px 16px', background: "#fff", border: '.5px solid gray', borderRadius: '50%', cursor: 'pointer' }}><West sx={{ color: "#0065D7", width: '0.7em' }} /></button>
                     <button onClick={handleScroll} style={{ padding: '10px 16px', background: "#0065D7", border: 'none', borderRadius: '50%', cursor: 'pointer' }}><East sx={{ color: "#fff", width: '0.7em' }} /></button>
                 </Box>
