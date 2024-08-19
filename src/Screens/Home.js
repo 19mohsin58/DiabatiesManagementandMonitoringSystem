@@ -9,6 +9,8 @@ import { KeyboardArrowRight, Star } from "@mui/icons-material";
 import sunShine from '../Components/Assets/sunlight.png'
 import stars from '../Components/Assets/stars.svg'
 import { useNavigate } from "react-router-dom";
+import landing from '../Components/Assets/Landing.png'
+
 function Home({ screenHeight, screenSize }) {
     const navigate = useNavigate()
     return (
@@ -128,7 +130,7 @@ function Home({ screenHeight, screenSize }) {
                 </Box>
                
                 <img
-                    src="https://s3-alpha-sig.figma.com/img/db01/9df7/ac8fd9f6a790fe5e7cc7d6d9bc3eb81d?Expires=1724025600&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4&Signature=LRuKSI8KW1qrrj3RmmAvrxYvIzKpJUvn0jlJNcu2yg5~w6Pxd4RVa4eNly7t05qTar37XvHZcERzmamP-ZvZIu5J7g-DLQ0oeYvOGWkc9Rq2MA4CyY~yE0iC3j5XK2vHnQtlfb3vKJ13XL6qsAG24Y~1~k7AVO21hnMsN6gDtSkeT29t~XYSdPxLDB~ld2NtlHsROlzRlUBxMZ8PMbOP8MXZM9jha~ajV0-gf3zl--v~MM64vlHXmiw304oOgBQpYRZXzNgcvtYXc5fUbGasuU-9YTTtZtQyf6HDqzbuvJJzN0ps88A6nvLT6aVx31o30wgDCP1jiyaO-m4pOmX3rw__"
+                    src={landing}
                     alt="Father and son"
                     style={{ width: screenSize > 900 ? '33%' : '100%', height: 'auto', }}
                 />

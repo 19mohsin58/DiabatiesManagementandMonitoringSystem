@@ -6,6 +6,7 @@ import WhatWeDo from "./WhatWeDo";
 import Customer from "./Customer";
 import AboutUs from "./AboutUs";
 import FAQs from "./FAQs";
+import NeedHelp from "./NeedHelp";
 
 
 
@@ -18,6 +19,7 @@ function LandingPage({ screenHeight, screenSize }) {
             <Customer screenHeight={screenHeight} screenSize={screenSize} />
             <AboutUs screenHeight={screenHeight} screenSize={screenSize} />
             <FAQs screenHeight={screenHeight} screenSize={screenSize}/>
+            <NeedHelp screenHeight={screenHeight} screenSize={screenSize}/>
         </Box>
     )
 }
