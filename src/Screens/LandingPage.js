@@ -9,6 +9,7 @@ import FAQs from "./FAQs";
 import NeedHelp from "./NeedHelp";
 import ContactUs from "./ContactUs";
 import Footer from "./Footer";
+import InstagramPost from "./IntagramPosts";
 
 
 
@@ -21,6 +22,7 @@ function LandingPage({ screenHeight, screenSize }) {
             <Customer screenHeight={screenHeight} screenSize={screenSize} />
             <AboutUs screenHeight={screenHeight} screenSize={screenSize} />
             <FAQs screenHeight={screenHeight} screenSize={screenSize}/>
+            <InstagramPost screenHeight={screenHeight} screenSize={screenSize}/>
             <NeedHelp screenHeight={screenHeight} screenSize={screenSize}/>
             <ContactUs screenHeight={screenHeight} screenSize={screenSize}/>
             <Footer screenHeight={screenHeight} screenSize={screenSize}/>

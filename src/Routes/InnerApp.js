@@ -15,6 +15,9 @@ import AboutUs from '../Screens/AboutUs';
 import FAQs from '../Screens/FAQs';
 import WhatsApp from '../Components/Assets/Whatsapp.png'
 import LandingPage from '../Screens/LandingPage';
+import PrivacyPolicy from '../Screens/PrivacyPolicy';
+import TermsAndConditions from '../Screens/TermsAndConitions';
+import GetInTouch from '../Screens/GetInTouch';
 
 function InnerApp({setUser,screenSize,screenHeight,setScreenHeight}) {
     
@@ -23,18 +26,20 @@ function InnerApp({setUser,screenSize,screenHeight,setScreenHeight}) {
     const message = ''; // Optional pre-filled message
   
     const whatsappLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-
+    
     return (
         <div style={{ margin: '0px', padding: '0px', position: "relative" }}>
             <NavBar screenHeight={screenHeight} />
             <Routes>
                 <Route element={<LandingPage screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize}/>} path='/' />
                 <Route element={<WhoWeAre screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/WhoWeAre' />
-                <Route element={<ContactUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/ContactUs' />
-                <Route element={<AboutUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/AboutUs' />
-                <Route element={<FAQs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/FAQs' />
+                <Route element={<GetInTouch screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize} />} path='/ContactUs' />
+                {/* <Route element={<AboutUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/AboutUs' />
+                <Route element={<FAQs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/FAQs' /> */}
                 <Route element={<SignUpForm screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/Signup' />
                 <Route element={<LoginForm setUser={setUser} screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/Login' />
+                <Route element={<PrivacyPolicy setUser={setUser} screenHeight={screenHeight} screenSize={screenSize} />} path='/PrivacyPolicies' />
+                <Route element={<TermsAndConditions setUser={setUser} screenHeight={screenHeight} screenSize={screenSize} />} path='/Conditions' />
             </Routes>
 
 

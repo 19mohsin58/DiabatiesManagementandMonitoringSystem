@@ -9,8 +9,8 @@ import Avatar from '@mui/material/Avatar';
 function ExchangeCalculator({ screenSize }) {
     return (
         <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative',marginTop:'2rem' }}>
-            <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: '0%', left: '3%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 999 }}>
-            </Box>
+             <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '-3%', lg: '-3%', md: '-3%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
+             </Box>
 
             <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
                 <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>

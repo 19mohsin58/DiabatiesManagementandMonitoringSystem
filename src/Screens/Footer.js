@@ -12,7 +12,7 @@ function Footer({ screenHeight, screenSize }) {
 
 
             <Box sx={{ width: '85%', padding: '2rem 1rem', borderRadius: '7px', background: 'linear-gradient(45deg, #4a9bf7, #2575fc)', borderRadius: '8px', margin: '0 auto', position: 'relative', overflow: "clip" }}>
-                <Box sx={{ width: '200px', height: '200px', position: 'absolute', top: { xl: '-22%', lg: '-22%', md: '-22%', sm: '-22%', xs: '-22%' }, left: { xl: '-1.5%', lg: '-1.5%', md: '-1.5%', sm: '-1%', xs: '-1%' }, backgroundColor: '#001B58', borderRadius: '50%', opacity: '1', zIndex: 1 }}>
+                <Box sx={{ width: '200px', height: '200px', position: 'absolute', top: { xl: '-22%', lg: '-22%', md: '-22%', sm: '-12%', xs: '-12%' }, left: { xl: '-1.5%', lg: '-1.5%', md: '-1.5%', sm: '-1.5%', xs: '-1.5%' }, backgroundColor: '#001B58', borderRadius: '50%', opacity: '1', zIndex: 1 }}>
                 </Box>
 
 
@@ -50,13 +50,13 @@ function Footer({ screenHeight, screenSize }) {
                         </Box>
                     </Box>
                     <Box sx={{ width: '100%', display: 'flex', flexDirection: 'row', gap: screenSize > 900 ? '3rem' :'1rem',flexWrap:'wrap' }}>
-                        <Link to={'/'} style={{ color: '#fff', textDecoration: 'none' }}>
+                        <Link to={'/Conditions'} style={{ color: '#fff', textDecoration: 'none' }}>
                             <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Legal Warning</Typography>
                         </Link>
                         <Link to={'/WhoWeAre'} style={{ color: '#fff', textDecoration: 'none' }}>
                             <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Cookies Policies</Typography>
                         </Link>
-                        <Link to={'/ContactUs'} style={{ color: '#fff', textDecoration: 'none' }}>
+                        <Link to={'/PrivacyPolicies'} style={{ color: '#fff', textDecoration: 'none' }}>
                             <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Privacy Policy</Typography>
                         </Link>
                         <Link to={'/AboutUs'} style={{ color: '#fff', textDecoration: 'none', }}>

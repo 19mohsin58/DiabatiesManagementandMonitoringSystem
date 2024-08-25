@@ -1,17 +1,20 @@
 import { Box, Typography } from "@mui/material";
 import React, { useState } from "react";
 import Logo from './Assets/azul.png'
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowRightAltSharp, CloseTwoTone, CropSharp, CropSquareSharp, KeyboardArrowRight } from "@mui/icons-material";
 
 import SegmentIcon from '@mui/icons-material/Segment';
 export default function NavBar({ screenHeight }) {
     const [open, setOpen] = useState(false)
+    const location = useLocation();
+    console.log(location.pathname, '====')
+
     return (
         <>
             <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none', xs: 'none' }, flexDirection: 'row', justifyContent: 'space-around', background: 'transparent', position: 'absolute', top: 0, width: '100%', zIndex: 9999, height: '100px', alignItems: 'center' }}>
-                <Box sx={{ width: { xl: '15%', lg: '26%', md: '26%', }, display: 'flex', justifyContent: 'center' }}>
-                    <img src={Logo} height={50} width={180} />
+                <Box sx={{ width: { xl: '15%', lg: '20%', md: '26%', }, display: 'flex', justifyContent: 'center' }}>
+                    <img src={Logo} height={40} width={140} />
                 </Box>
 
                 <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none' }, flexDirection: 'row', justifyContent: 'space-between', background: 'transparent', width: { xl: '40%', lg: '40%', md: '43.5%' } }}>
@@ -29,13 +32,13 @@ export default function NavBar({ screenHeight }) {
                     </Link>
 
                     <Link to={'/FAQs'} style={{ textDecoration: 'none', }}>
-                        <Typography sx={{ color: '#fff' }}>FAQs</Typography>
+                        <Typography sx={{  color: location.pathname === '/Login' || location.pathname === '/Signup' ?  '#fff' : '#000'  }}>FAQs</Typography>
                     </Link>
                 </Box>
 
                 <Box style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: '20px', width: { xl: '30%', lg: '30%', md: '35%' } }}>
                     <Link style={{ textDecoration: 'none' }} to={'/Signup'}>
-                        <button style={{ padding: '15px 25px', background: 'white', color: '#0065D7', borderRadius: '40px', border: 'none', cursor: 'pointer' }}>Open an Account</button>
+                        <button style={{ padding: '15px 25px', background: location.pathname === '/Login' || location.pathname === '/Signup' ?  'white' : '#0065D7', color: location.pathname === '/Login' || location.pathname === '/Signup' ?  '#0065D7' : '#fff', borderRadius: '40px', border: 'none', cursor: 'pointer' }}>Open an Account</button>
                     </Link>
 
                     <Link style={{ textDecoration: 'none' }} to={'/Login'}>
@@ -76,12 +79,12 @@ export default function NavBar({ screenHeight }) {
                         </Link>
 
                         <Link to={'/FAQs'} style={{ textDecoration: 'none', }}>
-                            <Typography sx={{ color: '#fff' }}>FAQs</Typography>
+                            <Typography sx={{ color: location.pathname === '/Login' || location.pathname === '/Signup' ?  '#fff' : '#000' }}>FAQs</Typography>
                         </Link>
                     </Box>
                     <Box style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: '20px', width: { xl: '30%', lg: '30%', md: '35%' } }}>
                         <Link style={{ textDecoration: 'none' }} to={'/Signup'}>
-                            <button style={{ padding: '15px 25px', background: 'white', color: '#0065D7', borderRadius: '40px', border: 'none', cursor: 'pointer' }}>Open an Account</button>
+                            <button style={{ padding: '15px 25px', background: location.pathname === '/Login' || location.pathname === '/Signup' ?  'white' : '#0065D7', color: location.pathname === '/Login' || location.pathname === '/Signup' ?  '#0065D7' : '#fff', borderRadius: '40px', border: 'none', cursor: 'pointer' }}>Open an Account</button>
                         </Link>
 
                         <Link style={{ textDecoration: 'none' }} to={'/Login'}>

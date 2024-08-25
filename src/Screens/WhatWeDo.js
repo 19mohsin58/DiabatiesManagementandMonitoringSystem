@@ -28,11 +28,11 @@ const navigate = useNavigate()
 
     return (
         <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative', marginTop: '2rem' }}>
-            <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: '0%', left: '3%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 999 }}>
-            </Box>
+             <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '-3%', lg: '-3%', md: '-3%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
+             </Box>
 
-            <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
-                <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
+            <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
+                <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
                     <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>What We Do</Typography>
                     <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
 
@@ -41,8 +41,9 @@ const navigate = useNavigate()
                 {
                     data.map((item, index) => {
                         return (
-                            <Box sx={{ padding:index === 1 ? '2rem 0rem' : '2rem 0rem', width: index === 1 ? '100%' : '100%', display: 'flex', flexDirection:screenSize < 900 ? 'column' : ( index === 1 ? 'row-reverse' : 'row'), flexWrap: 'wrap', justifyContent: 'space-between', background: index === 1 ? '#e8f1fa' : 'none' ,alignItems:'center', gap : screenSize < 900 && '2rem'}}>
-                                <Box sx={{ width: screenSize < 900 ? '100%':'49%', display: 'flex', flexDirection: 'column', gap: '1rem', }}>
+                            <Box sx={{ padding:index === 1 ? '2rem 0rem' : '2rem 0rem', background: index === 1 ? '#e8f1fa' : 'none', width:'100%'}}>
+                               <Box sx={{width: '85%', display: 'flex', flexDirection:screenSize < 900 ? 'column' : ( index === 1 ? 'row-reverse' : 'row'), flexWrap: 'wrap', justifyContent: 'space-between' ,alignItems:'center', gap : screenSize < 900 && '2rem', margin:'0 auto'}}>
+                               <Box sx={{ width: screenSize < 900 ? '100%':'49%', display: 'flex', flexDirection: 'column', gap: '1rem', }}>
                                     <Typography sx={{ color: '#001B58', fontSize: '25px', fontWeight: 'bold' }}>{item.title}</Typography>
                                     <Box sx={{ height: '2px', width: { xl: '30%', lg: '30%', md: '30%', sm: '30%', xs: '30%' }, background: '#0065D7', }}></Box>
 
@@ -64,6 +65,7 @@ const navigate = useNavigate()
 
                                 <Box sx={{ width: screenSize < 900 ? '100%':'49%', textAlign: index === 1 ? 'left':'right' }}>
                                     <img src={item.image} width={index === 1 ?(screenSize < 900 ? '100%' :  '90%'):'100%'} style={{ borderRadius: '10px' }} />
+                                </Box>
                                 </Box>
                             </Box>
                         )

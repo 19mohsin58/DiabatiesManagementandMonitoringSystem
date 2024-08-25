@@ -4,21 +4,24 @@ import colambia from './Assets/colombia.png'
 import nirobi from './Assets/nicaragua.png'
 import venuzila from './Assets/venezuela.png'
 import { Box, Typography } from "@mui/material";
+import slider1 from './Assets/Slider 1.png'
+import slider2 from './Assets/Slider 2.png'
+import slider3 from './Assets/Slider 3.png'
 
 export default function Slider({ screenHeight }) {
     const [currentSlide, setCurrentSlide] = useState(0)
     const [sliderData, setSliderData] = useState([{
-        image: 'https://s3-alpha-sig.figma.com/img/7d77/728b/9bfea642063c95a46ac2f2d3a79f8a0e?Expires=1723420800&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4&Signature=K5LQeWJx7s8taKuk0PgXO3f5IPuG8HhE3MqnzcmNhZfJ7KWCJ0ua5yu3Xh9EXcpNwrbtpNVfAp85Jl8ofh1NMyLhL4pORF7IVIy1nMicRormziJj~Qm73Nk91BSc5Y28DU0b4ybhFtzQyyykVzfYV1z6Rvi5B8czeBxCuP5xWG7Uoi13hk9FLrt3iVv~2Q6QvYPu~714R9VxHSdKbQGt0PjR7midtI-vGU-1MtjrSo~ON3S06Mq-7StBuZ7tQ5QETJ0xWix9~aePlaAopr~cab8x6u9XW-qdP7GMuety6ZjqThGHf2l5vwM-5LMKCNk5wOfs725gR6w6vS0zddPsEg__',
+        image: slider1,
         title: 'Quick Transfers',
         description: 'Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.'
     },
     {
-        image: 'https://s3-alpha-sig.figma.com/img/b43c/8ae4/f4d196ca5c38d010d811d9d8ab6f0a14?Expires=1723420800&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4&Signature=fbLLj4H~JeNkk7yqrBWsH1bhwZoCLBmR6kypxJT1HsQuE-3~b6ubwolP0gN~~Cn8w6icmZzIffeV3ljIqNbnlcjQ7XE~Sf4crxTzS5gSdISCsnrE3Ji1j7JoSxtB8sXplvP3-PrC83mU-pau8H1woaHgAHHdb7XQrSYcHtv9WVxwM8F2WkaDo6B42sfxGfilZEf3dOEv6Pobu-KE1uVwvRavfuLt5VvxwMvzt4gnQMutc8x64it-YU4vJTWrlK~hYVobPMHKHfWKMD5EMPVEUN1knjKCQYHagS8xcSmM9hmoSSWhJP0GGcbuIBZK4cenTCqx-CDOwvJjV~sra-1sxQ__',
+        image: slider2,
         title: 'Better Rates',
         description: 'Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.'
     },
     {
-        image: 'https://s3-alpha-sig.figma.com/img/6656/c0bc/14f6e8a4049f35b3cce28ad441d95c78?Expires=1723420800&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4&Signature=RLw-RVDBFM1F3v13bmepCXHg0Ao0O1dNz-Y02qlG57ucGicO9zsTYyIH0ajCoXPvv~b8P~4AgErwBuvzce--XJIRbNaqRerLgTTEgS6WpN2mJGKHgzlTqj4oHMOHmZmbJfIC-jPrmWOz~xPcEVj-hi9THPvcD9Ih8PNlIhNAarlRVyFn0RU4yvDerpHlzpTj-vzYVkSziH0VmqUmGswpXp2piwlHWoOvTlQNzwmQAnZ3JHHpc-ZZ8NwPqmMFYdgP6rQT3pf6LD9CX0oHzJItEJ9BjFQcbZmnP3VfLQS~SkJLEBGpmm8FO62BpfWqfjCBVMXJyHjZ~ix8JVEGCARa0w__',
+        image: slider3,
         title: 'No Commisions',
         description: 'Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.'
     }
