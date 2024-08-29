@@ -50,7 +50,7 @@ const AntSwitch = styled(Switch)(({ theme }) => ({
 
 
 
-function LoginForm({ screenHeight,setUser }) {
+function LoginForm({ screenHeight, setUser, screenSize }) {
 
     const [checked, setChecked] = useState(true);
 
@@ -61,27 +61,27 @@ function LoginForm({ screenHeight,setUser }) {
     const navigate = useNavigate()
 
     return (
-        <Box style={{ width: '100%', display: 'flex', }}>
-            <Box sx={{ width: {xl:'65%', lg:'65%', md:'60%',sm:'100%', xs:'100%'}, paddingTop: {xl:'9rem', lg:'8rem', md:'7rem', sm:'3.5rem', xs:'3.5rem'} }}>
+        <Box sx={{ width: '100%', display: 'flex', flexDirection: { xl: 'row', lg: 'row', md: 'row', sm: 'column-reverse', xs: 'column-reverse' } }}>
+            <Box sx={{ width: { xl: '65%', lg: '65%', md: '60%', sm: '100%', xs: '100%' }, paddingTop: { xl: '9rem', lg: '8rem', md: '7rem', sm: '3.5rem', xs: '3.5rem' } }}>
                 <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
 
 
                     <Box sx={{ width: '76.4%', }} >
-                        <Typography sx={{ color: '#001B58', fontSize: {xl:'30px', lg:'28px', md:'25px',sm:'25px',xs:'25px'}, marginBottom: '8px', fontWeight: 'bold' }}>Sign In</Typography>
-                        <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'14px',xs:'14px'} }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: { xl: '30px', lg: '28px', md: '25px', sm: '25px', xs: '25px' }, marginBottom: '8px', fontWeight: 'bold' }}>Sign In</Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
                     </Box>
 
                     <Box sx={{ width: '76.4%', display: 'flex', flexDirection: 'column', gap: '15px' }}>
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '5px' }}>
                             <Typography sx={{ fontWeight: 'bold', color: '#001B58', marginLeft: '5px' }}>
-                                Email
+                                Correo
                             </Typography>
                             <TextField type="email" placeholder="example@email.com" sx={{ width: '100%' }} />
                         </Box>
 
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '5px' }}>
                             <Typography sx={{ fontWeight: 'bold', color: '#001B58', marginLeft: '5px' }}>
-                                Password
+                                Contraseña
                             </Typography>
                             <TextField type="password" placeholder="Password" sx={{ width: '100%' }} />
                         </Box>
@@ -93,7 +93,7 @@ function LoginForm({ screenHeight,setUser }) {
 
                         <Box sx={{ width: '100%', display: 'flex', alignItems: 'center', gap: '10px' }}>
                             <AntSwitch defaultChecked inputProps={{ 'aria-label': 'ant design' }} />
-                            <p style={{ color: '#0065D7', fontFamily:'sans-serif' }}>
+                            <p style={{ color: '#0065D7', fontFamily: 'sans-serif' }}>
                                 Keep me logged in.
                             </p>
                         </Box>
@@ -101,7 +101,7 @@ function LoginForm({ screenHeight,setUser }) {
 
                         <Box>
                             <button
-                                onClick={()=>{
+                                onClick={() => {
 
                                     setUser(true)
                                     navigate('/User_Start')
@@ -120,7 +120,7 @@ function LoginForm({ screenHeight,setUser }) {
                         </Box>
 
                         <Box sx={{ width: '100%', textAlign: 'center' }}>
-                            <Typography sx={{ color: '#001B58', fontSize: {xl:'16px', lg:'15px', md:'15.5px',sm:'14px',xs:'14px'} }}> Don't Have an Account yet? <Link to={'/Signup'} style={{ color: '#0065D7', textDecoration: 'none' }}>Open an Account</Link>.</Typography>
+                            <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '14px', xs: '14px' } }}> Don't Have an Account yet? <Link to={'/Signup'} style={{ color: '#0065D7', textDecoration: 'none' }}>Open an Account</Link>.</Typography>
                         </Box>
                     </Box>
 
@@ -129,8 +129,8 @@ function LoginForm({ screenHeight,setUser }) {
             </Box>
 
 
-            <Box sx={{ width: {xl:'34%', lg:'34%', md:'39%',}, display: {xl:'flex', lg:'flex', md :'flex', sm:'none', xs:'none'}, flexDirection: 'column', justifyContent: 'center', height: screenHeight }}>
-                <Slider screenHeight={screenHeight} />
+            <Box sx={{ width: { xl: '34%', lg: '34%', md: '39%', sm: '76.4%', xs: '76.4%' }, display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'flex', xs: 'flex' }, flexDirection: 'column', justifyContent: 'center', height: { xl: screenHeight, lg: screenHeight, md: screenHeight, sm: screenHeight / 1.5, xs: screenHeight / 1.5 }, margin: { xs: "0 auto", sm: "0 auto", xl: 'none', lg: "none", md: 'none' } }}>
+                <Slider screenHeight={screenHeight} screenSize={screenSize} />
             </Box>
         </Box>
     )

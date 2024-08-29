@@ -36,8 +36,8 @@ function InnerApp({setUser,screenSize,screenHeight,setScreenHeight}) {
                 <Route element={<GetInTouch screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize} />} path='/ContactUs' />
                 {/* <Route element={<AboutUs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/AboutUs' />
                 <Route element={<FAQs screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/FAQs' /> */}
-                <Route element={<SignUpForm screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/Signup' />
-                <Route element={<LoginForm setUser={setUser} screenHeight={screenHeight} setScreenHeight={setScreenHeight} />} path='/Login' />
+                <Route element={<SignUpForm screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize} />} path='/Signup' />
+                <Route element={<LoginForm setUser={setUser} screenHeight={screenHeight} setScreenHeight={setScreenHeight} screenSize={screenSize} />} path='/Login' />
                 <Route element={<PrivacyPolicy setUser={setUser} screenHeight={screenHeight} screenSize={screenSize} />} path='/PrivacyPolicies' />
                 <Route element={<TermsAndConditions setUser={setUser} screenHeight={screenHeight} screenSize={screenSize} />} path='/Conditions' />
             </Routes>

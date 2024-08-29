@@ -12,8 +12,8 @@ const NeedHelp = ({ screenHeight, screenSize }) =>{
             <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', gap: '1.5rem' }}>
                 <Box sx={{ width: screenSize > 900 ?  '50%' :'100%', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                     <Box>
-                        <Typography sx={{ color: '#001B58', fontSize: '35px', fontWeight: 'bold' }}>Need Help?</Typography>
-                        <Typography sx={{ color: '#0065D7', fontSize: {xl:'30px', lg:'30px',md:'30px', sm:'30px', xs:'25px'}, fontWeight: 'bold' }}>Reach out to Support</Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: '35px', fontWeight: 'bold' }}>¿Necesitas ayuda?</Typography>
+                        <Typography sx={{ color: '#0065D7', fontSize: {xl:'30px', lg:'30px',md:'30px', sm:'30px', xs:'25px'}, fontWeight: 'bold' }}>Contáctanos!</Typography>
                     </Box>
                     <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
                 </Box>
@@ -27,18 +27,18 @@ const NeedHelp = ({ screenHeight, screenSize }) =>{
                         </Box>
 
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '.6rem' }}>
-                            <Typography sx={{ color: '#001B58', fontSize: '28px',fontWeight:'bold', }}>Monday to Friday</Typography>
+                            <Typography sx={{ color: '#001B58', fontSize: '28px',fontWeight:'bold', }}>Lunes a Viernes</Typography>
                             <Typography sx={{ color: '#0065D7', fontSize: {xl:'25px', lg:'25px',md:'25px', sm:'25px', xs:'20px'},fontWeight:'bold' }}>12:00 PM - 10:00 PM </Typography>
                         </Box>
                     </Box>
                     <Box sx={{  width:  screenSize > 900 ? '30%' :'100%',display: 'flex', flexDirection: 'column', gap: '.2rem', justifyContent:"space-between" }}>
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '.6rem' }}>
-                            <Typography sx={{ color: '#001B58', fontSize: '28px',fontWeight:'bold' }}>Email</Typography>
+                            <Typography sx={{ color: '#001B58', fontSize: '28px',fontWeight:'bold' }}>Correo</Typography>
                             <Typography sx={{ color: '#0065D7', fontSize:{xl:'25px', lg:'25px',md:'25px', sm:'25px', xs:'20px'},fontWeight:'bold' }}>info@cococambios.eu</Typography>
                         </Box>
 
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '.6rem' }}>
-                            <Typography sx={{ color: '#001B58', fontSize: '28px',fontWeight:'bold' }}>Saturdays</Typography>
+                            <Typography sx={{ color: '#001B58', fontSize: '28px',fontWeight:'bold' }}>Sabados</Typography>
                             <Typography sx={{ color: '#0065D7', fontSize: {xl:'25px', lg:'25px',md:'25px', sm:'25px', xs:'20px'},fontWeight:'bold', }}>1:00 PM - 09:00 PM </Typography>
                         </Box>
                     </Box>

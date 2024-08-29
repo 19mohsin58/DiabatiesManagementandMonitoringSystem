@@ -13,26 +13,26 @@ export default function NavBar({ screenHeight }) {
     return (
         <>
             <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none', xs: 'none' }, flexDirection: 'row', justifyContent: 'space-around', background: 'transparent', position: 'absolute', top: 0, width: '100%', zIndex: 9999, height: '100px', alignItems: 'center' }}>
-                <Box sx={{ width: { xl: '15%', lg: '20%', md: '26%', }, display: 'flex', justifyContent: 'center' }}>
+                <Box sx={{ width: { xl: '15%', lg: '17%', md: '26%', }, display: 'flex', justifyContent: 'center', background:"transparent" }}>
                     <img src={Logo} height={40} width={140} />
                 </Box>
 
-                <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none' }, flexDirection: 'row', justifyContent: 'space-between', background: 'transparent', width: { xl: '40%', lg: '40%', md: '43.5%' } }}>
+                <Box sx={{ display: { xl: 'flex', lg: 'flex', md: 'flex', sm: 'none' }, flexDirection: 'row', justifyContent: 'space-between', background: 'transparent', width: { xl: '45%', lg: '50%', md: '43.5%' ,} }}>
                     <Link to={'/'} style={{ color: '#000', textDecoration: 'none' }}>
-                        <Typography>Start</Typography>
+                        <Typography>Inicio</Typography>
                     </Link>
                     <Link to={'/WhoWeAre'} style={{ color: '#000', textDecoration: 'none' }}>
-                        <Typography>Who we are</Typography>
+                        <Typography>¿Quiénes Somos?</Typography>
                     </Link>
                     <Link to={'/ContactUs'} style={{ color: '#000', textDecoration: 'none' }}>
-                        <Typography>Contact us</Typography>
+                        <Typography>Contáctanos</Typography>
                     </Link>
                     <Link to={'/AboutUs'} style={{ color: '#000', textDecoration: 'none', }}>
                         <Typography>About us</Typography>
                     </Link>
 
                     <Link to={'/FAQs'} style={{ textDecoration: 'none', }}>
-                        <Typography sx={{  color: location.pathname === '/Login' || location.pathname === '/Signup' ?  '#fff' : '#000'  }}>FAQs</Typography>
+                        <Typography sx={{  color: location.pathname === '/Login' || location.pathname === '/Signup' ?  '#fff' : '#000'  }}>Preguntas Frecuentes</Typography>
                     </Link>
                 </Box>
 

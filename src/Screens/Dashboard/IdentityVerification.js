@@ -34,7 +34,7 @@ function IdentityVerification({ screenHeight }) {
                 }}
             >
                 <Typography variant="h6" fontWeight="bold" color='#001B58' gutterBottom>
-                    Verify Your Identity
+                Verifica Tu Identidad
                 </Typography>
                 <Typography variant="body2" color="GrayText" gutterBottom>
                     Let’s get started with setting up your dashboard.
@@ -89,7 +89,7 @@ function IdentityVerification({ screenHeight }) {
                             <Checkbox
                                 checked={selectedOptions.passport}
                                 onChange={handleChange}
-                                name="passport"
+                                name="Pasaporte"
                                 sx={{
                                     "&.Mui-checked": {
                                         color: selectedOptions.passport ? "#1e73e9" : "black",

@@ -4,11 +4,11 @@ import colambia from './Assets/colombia.png'
 import nirobi from './Assets/nicaragua.png'
 import venuzila from './Assets/venezuela.png'
 import { Box, Typography } from "@mui/material";
-import slider1 from './Assets/Slider 1.png'
-import slider2 from './Assets/Slider 2.png'
-import slider3 from './Assets/Slider 3.png'
+import slider1 from './Assets/Slider1.png'
+import slider2 from './Assets/Slider2.png'
+import slider3 from './Assets/Slider3.png'
 
-export default function Slider({ screenHeight }) {
+export default function Slider({ screenHeight , screenSize}) {
     const [currentSlide, setCurrentSlide] = useState(0)
     const [sliderData, setSliderData] = useState([{
         image: slider1,
@@ -34,7 +34,6 @@ export default function Slider({ screenHeight }) {
         return () => clearInterval(interval); // Cleanup the interval on component unmount
     }, [sliderData.length]);
 
-
     return (
         <Box style={{
             width: '100%', position: 'relative', height: screenHeight - 30, borderRadius: '10px', backgroundImage: `url(${sliderData[currentSlide]?.image})`,  backgroundSize: "cover",
@@ -54,9 +53,9 @@ export default function Slider({ screenHeight }) {
                 </Box>
 
                 <Box>
-                    <Typography sx={{fontSize:'2.5vw', lineHeight:'1'}}>{sliderData[currentSlide]?.title}</Typography>
+                    <Typography sx={{fontSize:'20px', lineHeight:'1'}}>{sliderData[currentSlide]?.title}</Typography>
                 </Box>
-                { currentSlide === 0 &&
+                { currentSlide === 0 && screenSize > 900 &&
                     <Box>
                     <ul style={{display:'flex', flexDirection:'row', justifyContent:'space-around',  fontSize:'1vw'}}>
                         <li>No Commissions</li>
@@ -66,7 +65,7 @@ export default function Slider({ screenHeight }) {
                 </Box>
                 }
                 <Box>
-                    <Typography sx={{fontSize:'1vw'}}>{sliderData[currentSlide]?.description}</Typography>
+                    <Typography sx={{fontSize:{ xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>{sliderData[currentSlide]?.description}</Typography>
                 </Box>
                 
                 <Box style={{display:'flex', flexDirection:'row', gap:'.7rem', alignItems:'center', marginBottom:'1.5rem'}}>

@@ -75,7 +75,7 @@ const LineChart = () => {
     return <Line data={data} options={options} />;
 };
 
-export {LineChart}
+export { LineChart }
 
 function Start() {
     const navigate = useNavigate()
@@ -103,17 +103,16 @@ function Start() {
                         color: '#001B58',
                         fontSize: '18px',
                         fontWeight: '600'
-                    }}>Please, Verify your email address.</Typography>
+                    }}>Por favor, verifica tu correo electrónico.</Typography>
                 </Box>
                 <Typography sx={{ color: 'GrayText', fontSize: '13px' }}>
-                    To start using the Services of Cococambios, you first need to verify your provided email address. A code was sent to your email
-                    address when you registered with us you will have to provide us that code. If you have not recived this code, then you can simply request for another one during the verification process.
+                    Para empezar a usar nuestro servicio necesitas verificar tu correo electrónico. Mandamos un código de verificación a tu correo cuando te registraste el cual deberás ingresar para tu verificación. Si no has recibido el código puedes volver a solicitarlo durante el proceso de verificiación.
                 </Typography>
-                <button 
-                  onClick={()=>{
-                    navigate('/EmailVerification')
-                }}
-                style={{ background: '#f5c158', border: 'none', padding: '10px 15px', color: "#001B58", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
+                <button
+                    onClick={() => {
+                        navigate('/EmailVerification')
+                    }}
+                    style={{ background: '#f5c158', border: 'none', padding: '10px 15px', color: "#001B58", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
             </Box>
             <Box sx={{
                 width: "45%",
@@ -139,14 +138,13 @@ function Start() {
                     }}>Please, Verify your Identity.</Typography>
                 </Box>
                 <Typography sx={{ color: 'GrayText', fontSize: '13px' }}>
-                    To start using the Services of Cococambios, you first need to verify your Identity. A code was sent to your email
-                    address when you registered with us you will have to provide us that code. If you have not recived this code, then you can simply request for another one during the verification process.
+                    Para empezar a usar nuestro servicio necesitas verificar tu correo electrónico. Mandamos un código de verificación a tu correo cuando te registraste el cual deberás ingresar para tu verificación. Si no has recibido el código puedes volver a solicitarlo durante el proceso de verificiación.
                 </Typography>
                 <button
-                onClick={()=>{
-                    navigate('/IdentityVerification')
-                }}
-                style={{ background: '#0065D7', border: 'none', padding: '10px 15px', color: "#fff", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
+                    onClick={() => {
+                        navigate('/IdentityVerification')
+                    }}
+                    style={{ background: '#0065D7', border: 'none', padding: '10px 15px', color: "#fff", width: '20%', borderRadius: '20px', fontWeight: '600', cursor: 'pointer' }} >Verify</button>
             </Box>
             <Box sx={{
                 width: "45%",
@@ -163,27 +161,27 @@ function Start() {
                         fontSize: '18px',
                         color: '#637082',
                         fontWeight: "600"
-                    }}>Exchange Rate History</Typography>
+                    }}>Historial de Tasas</Typography>
                 </Box>
                 <LineChart />
             </Box>
 
 
             <Box sx={{
-                width: {xl:'47.2%', lg:'48%', md:'48%'}, marginTop: "1.5rem", display: 'flex',
+                width: { xl: '47.2%', lg: '48%', md: '48%' }, marginTop: "1.5rem", display: 'flex',
                 flexDirection: 'column',
                 gap: '15px',
             }}>
 
-                <Box sx={{ backgroundColor: '#FFF', padding: '16px', borderRadius: '8px', display: 'flex', alignItems: 'center',  }}>
+                <Box sx={{ backgroundColor: '#FFF', padding: '16px', borderRadius: '8px', display: 'flex', alignItems: 'center', }}>
                     <Box sx={{ width: '50%' }}>
-                        <Typography variant="h6" sx={{ fontWeight: 'bold', color: '#001B58' }}>Current Rate</Typography>
+                        <Typography variant="h6" sx={{ fontWeight: 'bold', color: '#001B58' }}>Tasa Hoy</Typography>
                         <Typography sx={{ color: '#0065D7', fontWeight: 'bold', }}>5 Euros</Typography>
                     </Box>
 
 
                     <Box sx={{ width: '50%', borderLeft: '1px solid gray', paddingLeft: "20px" }} >
-                        <Typography variant="h6" sx={{ fontWeight: 'bold', color: '#001B58' }}>Current Rate</Typography>
+                        <Typography variant="h6" sx={{ fontWeight: 'bold', color: '#001B58' }}>Tasa Hoy</Typography>
                         <Typography sx={{ color: '#0065D7', fontWeight: 'bold' }}>40.00 Bolivars</Typography>
                     </Box>
 
@@ -200,8 +198,8 @@ function Start() {
                     <Typography sx={{ color: 'GrayText', fontSize: '13px' }}>
                         Update your profile picture, before you start using Cococambios. Because this will help us in the verification process.
                     </Typography>
-                    <button style={{ backgroundColor: '#0065D7', color: '#fff', padding: '12px 24px', borderRadius: '24px', border:'none', width:'60%', cursor:'pointer' }}>
-                        Update Profile Picture
+                    <button style={{ backgroundColor: '#0065D7', color: '#fff', padding: '12px 24px', borderRadius: '24px', border: 'none', width: '60%', cursor: 'pointer' }}>
+                        Actualizar Foto de Perfil
                     </button>
                 </Box>
 

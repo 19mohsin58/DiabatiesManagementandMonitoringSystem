@@ -25,22 +25,22 @@ function Footer({ screenHeight, screenSize }) {
                         <Box sx={{ width:  screenSize > 900 ? '70%' : '50%' , display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                             <Box sx={{ width: '100%', display: 'flex', flexDirection: 'row', gap: screenSize > 900 ? '3rem' : '1rem', justifyContent: screenSize > 900 ? 'flex-end' : 'flex-start',flexWrap:"wrap" }}>
                                 <Link to={'/'} style={{ color: '#fff', textDecoration: 'none' }}>
-                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Home</Typography>
+                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Inicio</Typography>
                                 </Link>
                                 <Link to={'/WhoWeAre'} style={{ color: '#fff', textDecoration: 'none' }}>
-                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>About</Typography>
+                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Sobre Nosotros</Typography>
                                 </Link>
                                 <Link to={'/ContactUs'} style={{ color: '#fff', textDecoration: 'none' }}>
-                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>How it Works</Typography>
+                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>¿Cómo cambiar?</Typography>
                                 </Link>
                                 <Link to={'/AboutUs'} style={{ color: '#fff', textDecoration: 'none', }}>
-                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Services</Typography>
+                                    <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Servicios</Typography>
                                 </Link>
                             </Box>
 
                             <Box sx={{ width:screenSize > 900 ? '100%' : '190%', display: 'flex', flexDirection: 'column', gap: '.5rem', alignItems:screenSize > 900 && 'flex-end', marginTop:screenSize < 900 && '1rem' }}>
 
-                                <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Email us at <a href="mailto:info@cococambios.eu" style={{ color: '#fff', textDecoration: 'none', fontWeight: '600' }}>info@cococambios.eu</a></Typography>
+                                <Typography sx={{ fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Contactanos <a href="mailto:info@cococambios.eu" style={{ color: '#fff', textDecoration: 'none', fontWeight: '600' }}>info@cococambios.eu</a></Typography>
 
                                 <Box sx={{ display: "flex", flexDirection: 'row', gap: '2rem' }}>
                                     <Typography sx={{ color: '#fff', }}>+34 610 53 41 99</Typography>

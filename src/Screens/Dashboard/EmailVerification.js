@@ -40,7 +40,7 @@ function EmailVerification({ screenHeight }) {
             >
                 <Box sx={{ width: '90%' }}>
                     <Typography variant="h6" fontWeight="bold" color='#001B58' gutterBottom>
-                        Verify Your Email
+                    Verifica Tu Correo
                     </Typography>
                     <Typography variant="body2" color="GrayText" gutterBottom>
                         Let’s get started with setting up your dashboard.
@@ -92,7 +92,7 @@ function EmailVerification({ screenHeight }) {
                     Confirmar
                 </Button>
                 <Box sx={{ width: '90%', textAlign: 'center', marginTop: 3 }}>
-                    <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '13px', xs: '13px' } }}> Did'nt Recieve any code? <a style={{ color: '#0065D7' }}>Send Code</a>.</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '13px', xs: '13px' } }}> ¿No recibiste el código? <a style={{ color: '#0065D7' }}>Reenviar</a>.</Typography>
                 </Box>
             </Box>
         </Box>

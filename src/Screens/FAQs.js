@@ -92,7 +92,7 @@ function FAQs({ screenHeight }) {
 
             <Box sx={{ width: '85%', display: 'flex', flexDirection: {xl:'row', lg:'row', md:'row', sm:'column', xs:'column'}, padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', gap: '1.5rem' }}>
                 <Box sx={{ width:  {xl:'35%', lg:'35%', md:'35%', sm:'100%', xs:'100%'}, display: 'flex', flexDirection: 'column', gap: '1.5rem', background:{xl:'none', lg:'none', md:'none', sm:'none', xs:'none', borderRadius:'0px'} }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '35px', fontWeight: 'bolder' }}>Frequently Asked <span style={{ color: '#0065D7', fontSize: '35px', }}>Questions</span> </Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: '35px', fontWeight: 'bolder' }}>Preguntas<br/><span style={{ color: '#0065D7', fontSize: '35px', }}> Frecuentes</span> </Typography>
                     <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
                 </Box>
 

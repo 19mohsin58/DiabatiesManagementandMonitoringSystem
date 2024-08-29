@@ -28,7 +28,7 @@ function Header({ screenHeight, setScreen }) {
             alignItems: 'flex-end'
         }}>
             <Box sx={{ margin: '.7rem 1.8rem' }}>
-                <Typography sx={{ color: '#001B58', fontSize: '28px', fontWeight: '600' }}>Hi 👋 {`Martin Gosman.`}</Typography>
+                <Typography sx={{ color: '#001B58', fontSize: '28px', fontWeight: '600' }}>Hola 👋 {`Martin Gosman.`}</Typography>
                 <Typography sx={{ color: '#c0c0c0', fontSize: '13px' }}>Let's get started with setting up your dashboard.</Typography>
             </Box>
 
@@ -104,7 +104,7 @@ function Dashboard({screenSize,setScreenHeight,screenHeight}) {
     <Box sx={{width:{sm:'75%', xs:'86%'}, margin:'0 auto',height:screenHeight / 4, display:'flex', flexDirection:'column', justifyContent:'center', gap:'10px'}}>
         <Typography sx={{fontSize:'30px', fontWeight:'bold', color:'#001B58'}}>Oops!</Typography>
 
-        <Typography sx={{fontSize:'14px', fontWeight:'500', color:'#001B58'}}>You will have to login on a desktop device to access your daahboard contents. <br /> Thanks!</Typography>
+        <Typography sx={{fontSize:'14px', fontWeight:'500', color:'#001B58'}}>Tendrás que ingresar desde una computadora para acceder a tu perfil. <br /> Thanks!</Typography>
     </Box>
     <Box sx={{ width: '200px', height: '200px', position: 'fixed', top: '10%', left: '3%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.03',zIndex:-1 }}>
     </Box>

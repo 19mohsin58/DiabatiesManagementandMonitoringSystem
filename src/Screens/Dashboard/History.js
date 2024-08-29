@@ -23,7 +23,7 @@ function History({ setScreen }) {
         console.log(newValue)
     };
     const uniqueCountries = Array.from(new Set(countries.map(c => c.code)))
-    .map(code => countries.find(c => c.code === code));
+        .map(code => countries.find(c => c.code === code));
 
     return (
         <Box sx={{
@@ -48,13 +48,16 @@ function History({ setScreen }) {
 
                     sx={{ display: 'flex', flexDirection: 'column', gap: '10px', }}>
 
-                    <Typography sx={{ color: '#001B58', fontSize: '25px', fontWeight: '600' }}>Transaction History</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: '25px', fontWeight: '600' }}>Historial de Transacciones</Typography>
                     <Typography sx={{ color: '#c0c0c0', fontSize: '15px' }}>You can View All of your transactions here and even search for them, you can also download the transaction statements.</Typography>
                 </Box>
 
 
-                <Box sx={{ width: '100%', display: 'flex', alignItems: 'center', gap: '.5rem', marginTop: '2rem' }}>
+                <Box sx={{ width: '100%', display: 'flex', alignItems: 'end', gap: '.5rem', marginTop: '2rem', }}>
                     <Box sx={{ width: '30%' }}>
+                        <Typography sx={{ color: '#001B58', fontSize: '16px', fontWeight: '600', marginBottom: '10px' }}>
+                            Fecha
+                        </Typography>
                         <LocalizationProvider dateAdapter={AdapterDayjs}>
                             <DatePicker
                                 sx={{
@@ -92,9 +95,12 @@ function History({ setScreen }) {
                         </LocalizationProvider>
                     </Box>
                     <Box sx={{ width: '30%' }}>
+                        <Typography sx={{ color: '#001B58', fontSize: '16px', fontWeight: '600', marginBottom: '10px' }}>
+                            Estado
+                        </Typography>
                         <Autocomplete
                             id="country-select"
-                            
+
                             options={uniqueCountries}
                             autoHighlight
                             getOptionLabel={(option) => `${option.name}`}
@@ -106,7 +112,7 @@ function History({ setScreen }) {
                                     <Flag code={option.code} style={{ width: '24px', marginRight: '8px' }} /> {option.name}
                                 </li>
                             )}
-                            style={{ width: '90%',  }}
+                            style={{ width: '90%', }}
                             sx={{
                                 '& .MuiInputBase-root': {
                                     height: "60px",
@@ -125,7 +131,7 @@ function History({ setScreen }) {
 
                             renderInput={(params) => (
                                 <TextField
-                                placeholder="Select a State"
+                                    placeholder="Select a State"
                                     {...params}
                                     inputProps={{
 
@@ -149,7 +155,7 @@ function History({ setScreen }) {
                         />
                     </Box>
                     <Box sx={{ width: '30%', }}>
-                        <button style={{ width: '50%', padding: '15px 2px', border: 'none', background: '#0065D7', color: '#fff', borderRadius: '20px', cursor: 'pointer' }}>Find</button>
+                        <button style={{ width: '50%', padding: '15px 2px', border: 'none', background: '#0065D7', color: '#fff', borderRadius: '20px', cursor: 'pointer' }}>Buscar</button>
                     </Box>
                 </Box>
 
@@ -163,7 +169,7 @@ function History({ setScreen }) {
 
             }}>
                 <Box sx={{ width: '100%', display: 'flex', alignItems: "center", justifyContent: 'space-between', borderBottom: '1.2px solid #c0c0c0', paddingBottom: '1rem' }}>
-                    <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Financial Details</Typography>
+                    <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Financial Transacciones</Typography>
                     <SimCardDownloadOutlined sx={{ color: "#001B58", }} />
                 </Box>
 

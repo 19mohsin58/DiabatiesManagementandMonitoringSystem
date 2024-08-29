@@ -54,7 +54,7 @@ function MyAccount({ setScreen }) {
 
                 <Box sx={{ width: '29%', background: "#fff", borderRadius: "7px", display: 'flex', flexDirection: 'column', padding: '1rem 1rem', gap: '1rem' }}>
                     <Box sx={{ width: '100%', display: 'flex', alignItems: "center", justifyContent: 'space-between', borderBottom: '1.2px solid #c0c0c0', paddingBottom: '1rem' }}>
-                        <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Personal Information</Typography>
+                        <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Información Personal</Typography>
                         <DriveFileRenameOutlineOutlined sx={{ color: "#001B58", }} />
                     </Box>
 
@@ -64,22 +64,22 @@ function MyAccount({ setScreen }) {
                         flexDirection: 'column',
                         gap: '3px'
                     }}>
-                        <Typography sx={{ color: '#c0c0c0' }}>Name</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Nombre</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>Martin</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Surname</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Apellido</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>Gosman</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>DNI</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Documento de Identidad</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>98755421</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Date of Birth</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Fecha de Nacimiento</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>July, 18th 1999</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Country of Birth</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>País</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>Estonia</Typography>
                     </Box>
                 </Box>
 
                 <Box sx={{ width: '29%', background: "#fff", borderRadius: "7px", display: 'flex', flexDirection: 'column', padding: '1rem 1rem', gap: '1rem' }}>
                     <Box sx={{ width: '100%', display: 'flex', alignItems: "center", justifyContent: 'space-between', borderBottom: '1.2px solid #c0c0c0', paddingBottom: '1rem' }}>
-                        <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Billing Address</Typography>
+                        <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Dirección</Typography>
                         <DriveFileRenameOutlineOutlined sx={{ color: "#001B58", }} />
                     </Box>
 
@@ -89,15 +89,15 @@ function MyAccount({ setScreen }) {
                         flexDirection: 'column',
                         gap: '3px'
                     }}>
-                        <Typography sx={{ color: '#c0c0c0' }}>Country Of Residence</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>País</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>Estonia</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>City</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Ciudad</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>Paju, Kurdla</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Street No</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Calle #</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>20th Bake Street</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Floor / Door No</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Piso</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>51st Floor</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Zip Code</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Código Postal</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>94415</Typography>
                     </Box>
                 </Box>
@@ -105,7 +105,7 @@ function MyAccount({ setScreen }) {
                 <Box sx={{ width: '29%',display: 'flex', flexDirection: 'column',justifyContent:'space-between'   }}>
                  <Box sx={{ background: "#fff",width:'90%',display: 'flex', flexDirection: 'column', padding: '1rem 1rem', gap: '1rem',borderRadius: "7px",}}>
                  <Box sx={{ width: '100%', display: 'flex', alignItems: "center", justifyContent: 'space-between', borderBottom: '1.2px solid #c0c0c0', paddingBottom: '1rem' }}>
-                        <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Contact Information</Typography>
+                        <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Información de Contacto</Typography>
                         <DriveFileRenameOutlineOutlined sx={{ color: "#001B58", }} />
                     </Box>
 
@@ -115,17 +115,17 @@ function MyAccount({ setScreen }) {
                         flexDirection: 'column',
                         gap: '3px'
                     }}>
-                        <Typography sx={{ color: '#c0c0c0' }}>Email</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Correo</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>martingosman21@gmail.com</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Phone No</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Número de Teléfono</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>244152668</Typography>
-                        <Typography sx={{ color: '#c0c0c0' }}>Password</Typography>
+                        <Typography sx={{ color: '#c0c0c0' }}>Contraseña</Typography>
                         <Typography sx={{ color: '#001B58', fontWeight: 'bold', }}>********</Typography>
                     </Box>
                  </Box>
 
                  <Box sx={{ background: "#fff",width:'90%',display: 'flex', flexDirection: 'column', padding: '1rem 1rem',alignItems:'center' ,borderRadius: "7px",}}>
-                    <button style={{background:'#eb5050', border:'none',  borderRadius:'25px', color:'#fff', fontWeight:'bold', fontSize:'16px', padding:'1rem 1.5rem', cursor:'pointer'}}>Close My Account</button>
+                    <button style={{background:'#eb5050', border:'none',  borderRadius:'25px', color:'#fff', fontWeight:'bold', fontSize:'16px', padding:'1rem 1.5rem', cursor:'pointer'}}>Eliminar mi Cuenta</button>
                  </Box>
                 </Box>
 
@@ -139,7 +139,7 @@ function MyAccount({ setScreen }) {
 
             }}>
                 <Box sx={{ width: '100%', display: 'flex', alignItems: "center", justifyContent: 'space-between', borderBottom: '1.2px solid #c0c0c0', paddingBottom: '1rem' }}>
-                    <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Financial Details</Typography>
+                    <Typography sx={{ color: "#001B58", fontWeight: 'bold', fontSize: '17px' }}>Detalles Transacciones</Typography>
                     <SimCardDownloadOutlined sx={{ color: "#001B58", }} />
                 </Box>
 

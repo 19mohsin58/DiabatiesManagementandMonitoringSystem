@@ -14,7 +14,7 @@ function ExchangeCalculator({ screenSize }) {
 
             <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
                 <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>Exchange Calculator</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>Calcula tus Tasas</Typography>
                     {/* <Typography sx={{ color: '#0065D7', fontSize: '30px', fontWeight: 'bolder' }}>Money</Typography> */}
                     <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
 
@@ -75,7 +75,7 @@ function ExchangeCalculator({ screenSize }) {
                                 )}
                             />
 
-                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: screenSize < 900 ? '100%' : 'auto' }}>How Many <a style={{ textDecoration: 'none', color: "#0065D7" }}>Euros</a> to send?</Typography>
+                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: screenSize < 900 ? '100%' : 'auto' }}>¿Cuántos <a style={{ textDecoration: 'none', color: "#0065D7" }}>Euros</a> quieres mandar?</Typography>
                             {
                                 screenSize < 900 &&
 
@@ -158,7 +158,7 @@ function ExchangeCalculator({ screenSize }) {
                                     />
                                 )}
                             />
-                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: screenSize < 900 ? '100%' : 'auto' }}>How Many <a style={{ textDecoration: 'none', color: "#0065D7" }}>Bollivars</a> you will receive?</Typography>
+                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: screenSize < 900 ? '100%' : 'auto' }}>¿Cuántos <a style={{ textDecoration: 'none', color: "#0065D7" }}>Bollivars</a> recibiré?</Typography>
                         </Box>
 
                     </Box>
@@ -222,9 +222,9 @@ function ExchangeCalculator({ screenSize }) {
                     </Box>
 
                     <Box sx={{ width: '100%', display: 'flex', flexDirection: "column", alignItems: 'center', gap: '1rem' }}>
-                        <button style={{ width: screenSize > 900 ? '50%' : '70%', padding: '15px 2px', border: 'none', background: '#0065D7', color: '#fff', borderRadius: '20px', cursor: 'pointer' }}>Transfer Now</button>
+                        <button style={{ width: screenSize > 900 ? '50%' : '70%', padding: '15px 2px', border: 'none', background: '#0065D7', color: '#fff', borderRadius: '20px', cursor: 'pointer' }}>Transferir Ahora</button>
                         <Box sx={{ width: {xl:'16%', lg:'20%', md:'25%', sm:'35%', xs:'50%'}, background: '#e8f1fa', borderRadius: '5px', display: 'flex', flexDirection: "column", alignItems: 'center', padding: '1rem 0px' }} >
-                            <Typography sx={{ fontWeight: 'bold', color: '#001B58', fontSize: '16px' }}>Current Rate</Typography>
+                            <Typography sx={{ fontWeight: 'bold', color: '#001B58', fontSize: '16px' }}>Tasa de Hoy</Typography>
                             <Typography sx={{ color: '#0065D7', fontWeight: 'bold', fontSize: '17px' }}>40.00 Bolivars</Typography>
                         </Box>
                     </Box>

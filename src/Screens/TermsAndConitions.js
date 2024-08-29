@@ -8,7 +8,7 @@ const TermsAndConditions = (screenSize, screenHeight) => {
         <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem',  paddingTop: {xl:'9rem', lg:'8rem', md:'7rem', sm:'3.5rem', xs:'3.5rem'} }}>
         
         <Box sx={{width:'85%', margin:'0 auto', background:'#bbc9be', height:'300px', marginBottom:'2rem', borderRadius:'8px'}}>
-            
+
         </Box>
 
 
@@ -18,7 +18,7 @@ const TermsAndConditions = (screenSize, screenHeight) => {
         </Box>
         <Box component="header" sx={{ marginBottom: '40px', width:screenSize?.screenSize > 900 ? '50%' : '100%' }}>
                 <Typography sx={{fontSize:'35px', color:'#001B58', fontWeight:"bold"}}>
-                    Our <span style={{ color: '#0065D7' }}>Terminos y<br /> Condiciones</span>
+                    <span style={{ color: '#0065D7' }}>Terminos y<br /> Condiciones</span>
                 </Typography>
                 <Typography  sx={{ marginTop: '16px', color:"#001B58" }}>
                     Simple transfers, payments for utilities, functional statement and card settings

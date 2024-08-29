@@ -43,8 +43,8 @@ function Transaction() {
 
             <Box sx={{ width: '97%', background: '#fff', display: 'flex', flexDirection: 'row', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between' }}>
                 <Box sx={{ width: '34%', position: 'relative', marginLeft: '1.5rem', }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>Exchange</Typography>
-                    <Typography sx={{ color: '#0065D7', fontSize: '30px', fontWeight: 'bolder' }}>Money</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>Cambia tu</Typography>
+                    <Typography sx={{ color: '#0065D7', fontSize: '30px', fontWeight: 'bolder' }}>Dinero</Typography>
                     <Typography sx={{ color: 'GrayText', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
                     <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: '1%', left: '0%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 999 }}>
                     </Box>
@@ -203,9 +203,9 @@ function Transaction() {
                     </Box>
 
                     <Box sx={{ width: '100%', display: 'flex', justifyContent: 'space-between' }}>
-                        <Typography sx={{ color: '#001B58' }}>How Many <a style={{ textDecoration: 'none', color: "#0065D7" }}>Euros</a> to send?</Typography>
+                        <Typography sx={{ color: '#001B58' }}>¿Cuántos <a style={{ textDecoration: 'none', color: "#0065D7" }}>Euros</a> quieren cambiar?</Typography>
                         <SyncAltRounded sx={{ color: '#0065D7' }} />
-                        <Typography sx={{ color: '#001B58' }}>How Many <a style={{ textDecoration: 'none', color: "#0065D7" }}>Bollivars</a> you will receive?</Typography>
+                        <Typography sx={{ color: '#001B58' }}>¿Cuántos <a style={{ textDecoration: 'none', color: "#0065D7" }}>Bollivars</a> quieres cambiar?</Typography>
                     </Box>
 
                     <Box sx={{ width: '100%', display: 'flex', justifyContent: 'space-between' }}>
@@ -248,7 +248,7 @@ function Transaction() {
                     </Box>
 
                     <Box sx={{width:'100%', }}>
-                            <button style={{width:'50%', padding:'15px 2px', border:'none', background:'#0065D7', color:'#fff', borderRadius:'20px', cursor:'pointer'}}>Transfer Now</button>
+                            <button style={{width:'50%', padding:'15px 2px', border:'none', background:'#0065D7', color:'#fff', borderRadius:'20px', cursor:'pointer'}}>Transferir Ahora</button>
                     </Box>
                 </Box>
             </Box>

@@ -41,13 +41,13 @@ function SideNav({ screen, setScreen, screenHeight }) {
             <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: '5px' }}>
                 <Link
                     to={'/User_Start'}
-                    onClick={()=>{
+                    onClick={() => {
                         setScreen('start')
                     }}
                     style={{
                         color: screen === 'start' ? '#0065D7' : '#001B58',
                         textDecoration: 'none',
-                        width: 150,
+                        width: '70%',
                         background: screen === 'start' ? '#e8f1fa' : 'none',
                         display: 'flex',
                         gap: '10px',
@@ -56,110 +56,110 @@ function SideNav({ screen, setScreen, screenHeight }) {
                     <Timeline sx={{
                         color: screen === 'start' ? '#0065D7' : '#001B58'
                     }} />
-                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Start</Typography>
+                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Inicio</Typography>
                 </Link>
 
 
                 <Link
-                onClick={()=>{
-                    setScreen('transaction')
-                }}
-                to={'/New_Transaction'} 
-                style={{ 
-                    color: screen === 'transaction' ? '#0065D7' : '#001B58', 
-                    textDecoration: 'none', 
-                    width: 160, 
-                    display: 'flex', 
-                    gap: '10px', 
-                    padding: '7px 12px', 
-                    borderRadius: '5px',
-                    background: screen === 'transaction' ? '#e8f1fa' : 'none',
+                    onClick={() => {
+                        setScreen('transaction')
+                    }}
+                    to={'/New_Transaction'}
+                    style={{
+                        color: screen === 'transaction' ? '#0065D7' : '#001B58',
+                        textDecoration: 'none',
+                        width: '70%',
+                        display: 'flex',
+                        gap: '10px',
+                        padding: '7px 12px',
+                        borderRadius: '5px',
+                        background: screen === 'transaction' ? '#e8f1fa' : 'none',
                     }}>
                     <CurrencyExchange sx={{ color: screen === 'transaction' ? '#0065D7' : '#001B58', width: '.9em' }} />
-                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>New Transaction</Typography>
+                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Nueva Transaccion</Typography>
                 </Link>
 
 
-                <Link 
-                to={'/History'} 
-                onClick={()=>{
-                    setScreen('history')
-                }}
-                style={{ 
-                    color: screen === 'history' ? '#0065D7' : '#001B58', 
-                    textDecoration: 'none', 
-                    width: 160, 
-                    display: 'flex', 
-                    gap: '10px', 
-                    padding: '7px 12px', 
-                    borderRadius: '5px',
-                    background: screen === 'history' ? '#e8f1fa' : 'none', 
+                <Link
+                    to={'/History'}
+                    onClick={() => {
+                        setScreen('history')
+                    }}
+                    style={{
+                        color: screen === 'history' ? '#0065D7' : '#001B58',
+                        textDecoration: 'none',
+                        width: '70%',
+                        display: 'flex',
+                        gap: '10px',
+                        padding: '7px 12px',
+                        borderRadius: '5px',
+                        background: screen === 'history' ? '#e8f1fa' : 'none',
                     }}>
                     <ContentPasteSearch sx={{ color: screen === 'history' ? '#0065D7' : '#001B58', }} />
-                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>History</Typography>
+                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Historial</Typography>
                 </Link>
 
 
-                <Link 
-                to={'/My_Account'} 
-                onClick={()=>{
-                    setScreen('myaccount')
-                }}
-                style={{ 
-                    color: screen === 'myaccount' ? '#0065D7' : '#001B58', 
-                    textDecoration: 'none', 
-                    width: 160, 
-                    display: 'flex', 
-                    gap: '10px', 
-                    padding: '7px 12px', 
-                    borderRadius: '5px',
-                    background: screen === 'myaccount' ? '#e8f1fa' : 'none',
-                     }}>
+                <Link
+                    to={'/My_Account'}
+                    onClick={() => {
+                        setScreen('myaccount')
+                    }}
+                    style={{
+                        color: screen === 'myaccount' ? '#0065D7' : '#001B58',
+                        textDecoration: 'none',
+                        width: '70%',
+                        display: 'flex',
+                        gap: '10px',
+                        padding: '7px 12px',
+                        borderRadius: '5px',
+                        background: screen === 'myaccount' ? '#e8f1fa' : 'none',
+                    }}>
                     <SupervisorAccountOutlined sx={{ color: screen === 'myaccount' ? '#0065D7' : '#001B58', }} />
-                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>My Accounts</Typography>
+                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Mis cuentas</Typography>
                 </Link>
 
-                <Link 
-                to={'/WhoWeAre'}
-                onClick={()=>{
-                    setScreen('reports')
-                }} 
-                style={{ 
-                    color: screen === 'reports' ? '#0065D7' : '#001B58', 
-                    textDecoration: 'none', 
-                    width: 160, 
-                    display: 'flex', 
-                    gap: '10px', 
-                    padding: '7px 12px', 
-                    borderRadius: '5px',
-                    background: screen === 'reports' ? '#e8f1fa' : 'none',
+                <Link
+                    to={'/WhoWeAre'}
+                    onClick={() => {
+                        setScreen('reports')
+                    }}
+                    style={{
+                        color: screen === 'reports' ? '#0065D7' : '#001B58',
+                        textDecoration: 'none',
+                        width: '70%',
+                        display: 'flex',
+                        gap: '5px',
+                        padding: '7px 12px',
+                        borderRadius: '5px',
+                        background: screen === 'reports' ? '#e8f1fa' : 'none',
                     }}>
                     <AssessmentOutlined sx={{ color: screen === 'reports' ? '#0065D7' : '#001B58', }} />
-                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Custom Reports</Typography>
+                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Reporte Personalizado</Typography>
                 </Link>
 
-                <Link 
-                to={'/WhoWeAre'}
-                onClick={()=>{
-                    setScreen('settings')
-                }} 
-                style={{ 
-                    color: screen === 'settings' ? '#0065D7' : '#001B58', 
-                    textDecoration: 'none', 
-                    width: 160, 
-                    display: 'flex', 
-                    gap: '10px', 
-                    padding: '7px 12px', 
-                    borderRadius: '5px',
-                    background: screen === 'settings' ? '#e8f1fa' : 'none',
+                <Link
+                    to={'/WhoWeAre'}
+                    onClick={() => {
+                        setScreen('settings')
+                    }}
+                    style={{
+                        color: screen === 'settings' ? '#0065D7' : '#001B58',
+                        textDecoration: 'none',
+                        width: '70%',
+                        display: 'flex',
+                        gap: '10px',
+                        padding: '7px 12px',
+                        borderRadius: '5px',
+                        background: screen === 'settings' ? '#e8f1fa' : 'none',
                     }}>
-                    <SettingsOutlined sx={{ color:  screen === 'settings' ? '#0065D7' : '#001B58', }} />
-                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Settings</Typography>
+                    <SettingsOutlined sx={{ color: screen === 'settings' ? '#0065D7' : '#001B58', }} />
+                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Ajustes</Typography>
                 </Link>
 
-                <Link to={'/WhoWeAre'} style={{ color: '#001B58', textDecoration: 'none', width: 160, display: 'flex', gap: '10px', padding: '7px 12px', borderRadius: '5px' }}>
+                <Link to={'/WhoWeAre'} style={{ color: '#001B58', textDecoration: 'none',width: '70%', display: 'flex', gap: '10px', padding: '7px 12px', borderRadius: '5px' }}>
                     <LogoutOutlined sx={{ color: '#001B58', transform: 'rotate(180deg)' }} />
-                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Logout</Typography>
+                    <Typography sx={{ fontWeight: '600', fontSize: '14px' }}>Salir</Typography>
                 </Link>
             </Box>
 
@@ -177,9 +177,9 @@ function SideNav({ screen, setScreen, screenHeight }) {
                 }}>
                     <img src={currency} width={100} height={70} />
                     <p style={{ textAlign: 'center', fontSize: '9px', fontFamily: 'sans-serif', color: 'GrayText' }}>Let's start<br />exchanging currencies!</p>
-                    <button onClick={()=>{
+                    <button onClick={() => {
                         navigate('/AddBankAccount')
-                    }} style={{ background: '#0065D7', color: '#fff', border: 'none', borderRadius: '20px', padding: '10px', width: '70%', cursor:'pointer' }}>Get Started</button>
+                    }} style={{ background: '#0065D7', color: '#fff', border: 'none', borderRadius: '20px', padding: '10px', width: '70%', cursor: 'pointer' }}>Get Started</button>
                 </Box>
             </Box>
         </Box>
