@@ -80,7 +80,7 @@ function Customer({ screenSize }) {
 
             <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
                 <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bold' }}>What our <span style={{ color: '#0065D7', fontSize: '30px', }}>Customer Says</span></Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bold' }}>Nuestros <span style={{ color: '#0065D7', fontSize: '30px', }}>Clients</span></Typography>
 
                     <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
 

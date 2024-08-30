@@ -10,33 +10,33 @@ import { useNavigate } from "react-router-dom";
 function WhatWeDo({ screenSize }) {
 const navigate = useNavigate()
     const data = [{
-        title: 'Services We Offer',
+        title: 'Nuestros Servicios',
         image: 'https://st2.depositphotos.com/1017228/8582/i/450/depositphotos_85828344-stock-photo-portrait-of-a-smiling-man.jpg',
-        points: ['Exchange Euros to Bollivars by Transfering Money', 'Exchange Euros to Dollars by Transfer', 'Euoros Exchange & Receipt of Dollars in cash in Spain.', 'Exchange of Dollars & Receipt of Euoros in Spain.']
+        points: ['Cambio de divisas de Latinoamérica a Europa', 'Cambio de Euros a Dólares por transferencia', 'Venta de dólares', 'Cambio de Dolar a Euro']
     },
     {
-        title: 'How to Exchange',
+        title: '¿Cómo Registratre?',
         image: 'https://i1.pickpik.com/photos/693/796/911/laptop-code-programming-computer-preview.jpg',
-        points: ['Register on our website and fill in all the fields.', 'Check your email and verify the validation code we sent you.', 'Take a legible photo of your ID & make sure:', 'Upload your ID to the website.','Wait for your validation review process to be completed.', 'Start exchanging Money.']
+        points: ['Registrate en nuestra web.', 'Recibirás un código de verificación por correo.', 'Deberás tomar una foto de ti y tu documento para validar tu identidad', 'Carga tu ID al website.','Espera a que nuestro proceso de verificación autorice tu cuenta.', 'Una vez aprobado, podrás empezar a cambiuar con nosotros.']
     },
     {
-        title: 'Why Us?',
+        title: '¿Por qué Elegirnos?',
         image: 'https://images.pexels.com/photos/3779448/pexels-photo-3779448.jpeg',
-        points: ['We Offer a Guarenteed Security', 'Exchanges without paying any commissions.', 'Your Money arrives in a few minutes.', 'We are all over the European Union.', 'We Offer you the highest exchange rates on the market.']
+        points: ['Te ofrecemos seguridad y confianza.', 'No cobramos comisiones!.', 'Tu dinero llega en poco minutos!.', 'Estamos a través de toda la Unión Europea.', 'Te ofrecemos las mejores tasas del mercado.']
     }
 ]
 
     return (
         <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative', marginTop: '2rem' }}>
-             <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '-3%', lg: '-3%', md: '-3%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
-             </Box>
+             {/* <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '-3%', lg: '-3%', md: '-3%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
+             </Box> */}
 
             <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
-                <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
+                {/* <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
                     <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>What We Do</Typography>
                     <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
 
-                </Box>
+                </Box> */}
 
                 {
                     data.map((item, index) => {

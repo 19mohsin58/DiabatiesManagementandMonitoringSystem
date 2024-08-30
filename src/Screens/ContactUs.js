@@ -13,7 +13,7 @@ function ContactUs({ screenHeight, screenSize }) {
             <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', gap: '1.5rem' }}>
                 <Box sx={{ width: screenSize > 900 ? '50%' : '100%', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                     <Box>
-                        <Typography sx={{ color: '#001B58', fontSize: { xl: '35px', lg: '35px', md: '35px', sm: '35px', xs: '28px' }, fontWeight: 'bold' }}>Let's <span style={{ color: '#0065D7' }}>Get in Touch</span></Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: { xl: '35px', lg: '35px', md: '35px', sm: '35px', xs: '28px' }, fontWeight: 'bold' }}>Contáctanos</Typography>
                     </Box>
                     <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
                 </Box>
@@ -22,21 +22,21 @@ function ContactUs({ screenHeight, screenSize }) {
                     <Box sx={{ width: screenSize < 900 ? '100%' : '60%', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                             <Typography sx={{ fontWeight: 'bold', color: '#001B58', marginLeft: '5px' }}>
-                                Email
+                                Correo
                             </Typography>
                             <TextField type="email" placeholder="example@email.com" sx={{ width: '100%' }} />
                         </Box>
 
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '5px' }}>
                             <Typography sx={{ fontWeight: 'bold', color: '#001B58', marginLeft: '5px' }}>
-                                Name
+                                Nombre
                             </Typography>
                             <TextField type="name" placeholder="Full Name" sx={{ width: '100%' }} />
                         </Box>
 
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '5px' }}>
                             <Typography sx={{ fontWeight: 'bold', color: '#001B58', marginLeft: '5px' }}>
-                                Message
+                                Mensaje
                             </Typography>
                             <TextField type="name" placeholder="Write your Message Here" multiline rows={4} sx={{ width: '100%' }} />
                         </Box>
