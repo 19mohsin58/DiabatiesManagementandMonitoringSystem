@@ -20,12 +20,13 @@ function Home({ screenHeight, screenSize }) {
     const navigate = useNavigate()
     
     // Icons to replace the flags array
-    const featureIcons = [glucose, meal, report, glucose, meal]; 
+    const featureIcons = [glucose, meal, report, ]; 
 
     return (
         <Box
             sx={{
                 display: 'flex',
+                minHeight:'500px',
                 flexDirection: { xs: 'column', sm: 'column', md: 'row' },
                 justifyContent: 'space-between',
                 alignItems: 'center',
@@ -34,12 +35,12 @@ function Home({ screenHeight, screenSize }) {
                 position: 'relative',
                 width: '100%',
                 overflow: 'hidden',
-                marginTop: screenSize > 900 ? '0' : '2.5rem',
+                marginTop: screenSize > 900 ? '' : '2.5rem',
                 gap: screenSize > 900 ? '0' : '1rem'
             }}
         >
             {/* Left Side Content */}
-            <img src={sunShine} style={{ width: '250px', height: '250px', position: 'absolute', top: screenSize > 900 ? '10%' : '1%', left: screenSize > 900 ? '4%' : '1%', opacity: '0.3', zIndex: 999 }} alt="Sunshine background graphic" />
+            <img src={sunShine} style={{ width: '250px', height: '250px', position: 'absolute', top: screenSize > 900 ? '10%' : '%', left: screenSize > 900 ? '4%' : '1%', opacity: '0.3', zIndex: 999 }} alt="Sunshine background graphic" />
             <img src={stars} style={{ width: '50px', height: '50px', position: 'absolute', top: screenSize > 900 ? '18%' : '0%', left: screenSize > 900 ? '53%' : '80%', zIndex: 999 }} alt="Stars graphic" />
             <Box sx={{ width: '150px', height: '150px', position: 'absolute', top: screenSize > 900 ? '65%' : screenSize > 460 ? '20%' : '30%', right: screenSize > 900 ? '50%' : '10%', backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.03', zIndex: 999 }}>
             </Box>
@@ -58,7 +59,7 @@ function Home({ screenHeight, screenSize }) {
                 </Box>
 
                 {/* Title: Changed from currency to DMMS project title */}
-                <Typography variant="h3" gutterBottom sx={{ fontWeight: '700', color: '#001B58' }}>
+                <Typography variant="h4" gutterBottom sx={{ fontWeight: '700', color: '#001B58' }}>
                     Diabetes Management & Monitoring System (DMMS)
                 </Typography>
 
@@ -66,15 +67,15 @@ function Home({ screenHeight, screenSize }) {
                 <Box sx={{ display: 'flex', gap: { xl: 2, lg: 2, md: 2, sm: 2, xs: 1.4 }, alignItems: 'center', color: '#0065D7' }}>
                     {/* Feature 1: Blood Sugar Tracking */}
                     <Typography variant="body1" sx={{ display: 'flex', alignItems: 'center', fontSize: { xl: '1rem', lg: '1rem', sm: '1rem', xs: '0.6rem' } }}>
-                        <TrendingUp sx={{ width: { xl: '0.8em', lg: '0.8rem', md: '0.8rem', sm: '0.8rem', xs: '0.799rem' }, marginRight: '3px' }} /> Track Sugar Levels [cite: 48]
+                        <TrendingUp sx={{ width: { xl: '0.8em', lg: '0.8rem', md: '0.8rem', sm: '0.8rem', xs: '0.799rem' }, marginRight: '3px' }} /> Track Sugar Levels
                     </Typography>
                     {/* Feature 2: Meal Logging */}
                     <Typography variant="body1" sx={{ display: 'flex', alignItems: 'center', fontSize: { xl: '1rem', lg: '1rem', sm: '1rem', xs: '0.6rem' } }}>
-                        <Favorite sx={{ width: { xl: '0.8em', lg: '0.8rem', md: '0.8rem', sm: '0.8rem', xs: '0.799rem' }, marginRight: '3px' }} /> Nutrition Tracker [cite: 49]
+                        <Favorite sx={{ width: { xl: '0.8em', lg: '0.8rem', md: '0.8rem', sm: '0.8rem', xs: '0.799rem' }, marginRight: '3px' }} /> Nutrition Tracker
                     </Typography>
                     {/* Feature 3: Medication Reminders */}
                     <Typography variant="body1" sx={{ display: 'flex', alignItems: 'center', fontSize: { xl: '1rem', lg: '1rem', md: '1rem', sm: '1rem', xs: '0.6rem' } }}>
-                        <Notifications sx={{ width: { xl: '0.8em', lg: '0.8rem', md: '0.8rem', sm: '0.8rem', xs: '0.799rem' }, marginRight: '3px' }} /> Medicine Alerts [cite: 50]
+                        <Notifications sx={{ width: { xl: '0.8em', lg: '0.8rem', md: '0.8rem', sm: '0.8rem', xs: '0.799rem' }, marginRight: '3px' }} /> Medicine Alerts
                     </Typography>
                 </Box>
 

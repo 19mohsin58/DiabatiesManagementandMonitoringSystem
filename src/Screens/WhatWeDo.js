@@ -1,74 +1,134 @@
-import { Autocomplete, Box, Button, Container, Grid, InputAdornment, TextField, Typography } from "@mui/material";
-import React, { useState } from "react";
-import { ArrowDownwardOutlined, CheckCircle, KeyboardArrowDownOutlined, Mail, NotificationAdd, Notifications, Person, ReportOutlined, SyncAltRounded } from "@mui/icons-material";
-import Avatar from '@mui/material/Avatar';
+import { Box, Typography } from "@mui/material";
+import React from "react";
+import { CheckCircle } from "@mui/icons-material";
 import { useNavigate } from "react-router-dom";
 
 
-
-
-function WhatWeDo({ screenSize }) {
+function ProjectFeatures({ screenSize }) {
 const navigate = useNavigate()
+    
+    // Reworked data structure for DMMS features, focusing on Objectives [cite: 47]
     const data = [{
-        title: 'Nuestros Servicios',
-        image: 'https://st2.depositphotos.com/1017228/8582/i/450/depositphotos_85828344-stock-photo-portrait-of-a-smiling-man.jpg',
-        points: ['Cambio de divisas de Latinoamérica a Europa', 'Cambio de Euros a Dólares por transferencia', 'Venta de dólares', 'Cambio de Dolar a Euro']
+        title: 'Core Monitoring Features',
+        // Placeholder image for tracking/logging
+        image: 'https://www.ecomsurgicals.com/wp-content/webpc-passthru.php?src=https://www.ecomsurgicals.com/wp-content/uploads/2018/05/complication.jpg&nocache=1',
+        points: [
+            'Record daily blood sugar levels and time.', 
+            'Integrated nutrition and diet tracker tailored for diabetic needs.', 
+            'Log and monitor all medication intake and dosage.', 
+            'Personalized reminders for medicine, checks, and appointments.'
+        ]
     },
     {
-        title: '¿Cómo Registratre?',
-        image: 'https://i1.pickpik.com/photos/693/796/911/laptop-code-programming-computer-preview.jpg',
-        points: ['Registrate en nuestra web.', 'Recibirás un código de verificación por correo.', 'Deberás tomar una foto de ti y tu documento para validar tu identidad', 'Carga tu ID al website.','Espera a que nuestro proceso de verificación autorice tu cuenta.', 'Una vez aprobado, podrás empezar a cambiuar con nosotros.']
-    },
-    {
-        title: '¿Por qué Elegirnos?',
+        title: 'How It Works (Patient Steps)',
+        // Placeholder image for user interaction/sign up
         image: 'https://images.pexels.com/photos/3779448/pexels-photo-3779448.jpeg',
-        points: ['Te ofrecemos seguridad y confianza.', 'No cobramos comisiones!.', 'Tu dinero llega en poco minutos!.', 'Estamos a través de toda la Unión Europea.', 'Te ofrecemos las mejores tasas del mercado.']
+        points: [
+            'Sign up and verify your account.', 
+            'Set your personalized health goals and medication schedule.', 
+            'Easily log sugar readings, meals, and medication via the web platform.', 
+            'Receive real-time alerts for abnormal readings or missed medication.',
+            'View personalized diet and lifestyle recommendations.',
+            'Share your comprehensive health reports directly with your doctor.'
+        ]
+    },
+    {
+        title: 'Benefits and Key Advantages',
+        // Placeholder image for positive health outcomes/reporting
+        image: 'https://images.pexels.com/photos/4033148/pexels-photo-4033148.jpeg',
+        points: [
+            'Continuous and accurate health tracking minimizes errors from manual logs.', 
+            'Generate detailed reports and graphs for better trend analysis.', 
+            'Improved medication adherence through smart reminders.', 
+            'Insights help you and your doctor manage diabetes more effectively.',
+            'Simple, user-friendly interface designed for seamless use.'
+        ]
     }
 ]
 
     return (
         <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative', marginTop: '2rem' }}>
-             {/* <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '-3%', lg: '-3%', md: '-3%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
-             </Box> */}
-
+            
             <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
-                {/* <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>What We Do</Typography>
-                    <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
-
-                </Box> */}
-
+                
                 {
                     data.map((item, index) => {
                         return (
-                            <Box sx={{ padding:index === 1 ? '2rem 0rem' : '2rem 0rem', background: index === 1 ? '#e8f1fa' : 'none', width:'100%'}}>
-                               <Box sx={{width: '85%', display: 'flex', flexDirection:screenSize < 900 ? 'column' : ( index === 1 ? 'row-reverse' : 'row'), flexWrap: 'wrap', justifyContent: 'space-between' ,alignItems:'center', gap : screenSize < 900 && '2rem', margin:'0 auto'}}>
-                               <Box sx={{ width: screenSize < 900 ? '100%':'49%', display: 'flex', flexDirection: 'column', gap: '1rem', }}>
-                                    <Typography sx={{ color: '#001B58', fontSize: '25px', fontWeight: 'bold' }}>{item.title}</Typography>
-                                    <Box sx={{ height: '2px', width: { xl: '30%', lg: '30%', md: '30%', sm: '30%', xs: '30%' }, background: '#0065D7', }}></Box>
+                            <Box 
+                                key={index}
+                                sx={{ 
+                                    padding: '2rem 0rem', 
+                                    background: index === 1 ? '#e8f1fa' : 'none', 
+                                    width:'100%'
+                                }}
+                            >
+                               <Box 
+                                   sx={{
+                                       width: '85%', 
+                                       display: 'flex', 
+                                       // Toggle image/text order based on index
+                                       flexDirection: screenSize < 900 ? 'column' : ( index === 1 ? 'row-reverse' : 'row'), 
+                                       flexWrap: 'wrap', 
+                                       justifyContent: 'space-between', 
+                                       alignItems:'center', 
+                                       gap : screenSize < 900 ? '2rem' : '4%', 
+                                       margin:'0 auto'
+                                    }}
+                                >
+                                    {/* Text and Points Section */}
+                                    <Box sx={{ width: screenSize < 900 ? '100%':'48%', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                                        <Typography sx={{ color: '#001B58', fontSize: '25px', fontWeight: 'bold' }}>{item.title}</Typography>
+                                        <Box sx={{ height: '3px', width: { xl: '30%', lg: '30%', md: '35%', sm: '30%', xs: '30%' }, background: '#0065D7' }}></Box>
 
 
-                                    <Box sx={{ marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '1rem', }}>
+                                        <Box sx={{ marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
 
-                                        {
-                                            item.points.map((v, i) => {
-                                                return <Box sx={{ display: 'flex', flexDirection: 'row', gap: '10px', alignItems:'center' }}><CheckCircle sx={{ color: '#0065D7' }} /> <Typography color={'#001B58'}>{v}</Typography></Box>
-                                            })
+                                            {
+                                                item.points.map((v, i) => {
+                                                    return (
+                                                        <Box key={i} sx={{ display: 'flex', flexDirection: 'row', gap: '10px', alignItems:'flex-start' }}>
+                                                            <CheckCircle sx={{ color: '#0065D7', marginTop: '4px', fontSize: '1.1rem' }} /> 
+                                                            <Typography color={'#001B58'}>{v}</Typography>
+                                                        </Box>
+                                                    );
+                                                })
+                                            }
                                             
-                                        }
-                                        {
-                                            index === 1 && 
-                                            <button onClick={()=> navigate('/Signup')} style={{ padding: '15px 0px', background: '#0065D7', color: '#fff', borderRadius: '40px', border: 'none', cursor: 'pointer', width:screenSize < 900 ? '60%' :'35%' }}>Open an Account</button>
-                                        }
+                                            {/* Action Button for the "How It Works" Section */}
+                                            {
+                                                index === 1 && 
+                                                <button 
+                                                    onClick={()=> navigate('/Signup')} 
+                                                    style={{ 
+                                                        padding: '15px 0px', 
+                                                        background: '#0065D7', 
+                                                        color: '#fff', 
+                                                        borderRadius: '40px', 
+                                                        border: 'none', 
+                                                        cursor: 'pointer', 
+                                                        fontWeight: 'bold',
+                                                        width:screenSize < 900 ? '60%' :'35%', 
+                                                        marginTop: '15px' 
+                                                    }}
+                                                >
+                                                    Start Tracking
+                                                </button>
+                                            }
+                                        </Box>
+                                    </Box>
+
+                                    {/* Image Section */}
+                                    <Box sx={{ width: screenSize < 900 ? '100%':'48%', textAlign: index === 1 ? 'left':'right' }}>
+                                        <img 
+                                            src={item.image} 
+                                            alt={`Image representing ${item.title}`}
+                                            width={screenSize < 900 ? '100%' : '100%'} // Use 100% of parent box width
+                                            style={{ borderRadius: '10px', maxWidth: '500px', height: 'auto' }} 
+                                        />
                                     </Box>
                                 </Box>
-
-                                <Box sx={{ width: screenSize < 900 ? '100%':'49%', textAlign: index === 1 ? 'left':'right' }}>
-                                    <img src={item.image} width={index === 1 ?(screenSize < 900 ? '100%' :  '90%'):'100%'} style={{ borderRadius: '10px' }} />
-                                </Box>
-                                </Box>
                             </Box>
-                        )
+                        );
                     })
                 }
 
@@ -78,4 +138,4 @@ const navigate = useNavigate()
     )
 }
 
-export default WhatWeDo;
+export default ProjectFeatures;

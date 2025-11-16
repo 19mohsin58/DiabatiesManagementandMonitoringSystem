@@ -1,8 +1,9 @@
 import { Accordion, AccordionDetails, AccordionSummary, Box, Typography } from "@mui/material";
 import React, { useState } from "react";
-import Inprogress from "../Components/Inprogress";
-import { Add, ExpandMore, Remove } from "@mui/icons-material";
+// Removed unused import: Inprogress 
+import { Add, Remove } from "@mui/icons-material";
 
+// Sub-component remains unchanged, handles the styling and state change
 const QuestionAsnwers = ({ setFaq, item, index, faq }) => {
     return (
         <Box sx={{ width: '100%', margin: "0 auto", }}>
@@ -36,15 +37,17 @@ const QuestionAsnwers = ({ setFaq, item, index, faq }) => {
 
 function FAQs({ screenHeight }) {
 
-    const [faq, setFaq] = useState([{
+    // Content Array updated for DMMS
+    const [faq, setFaq] = useState([
+    {
         question: (
             <>
-                ¿Cuáles son los tipos de <a href="https://coco-cambios.web.app" style={{ fontWeight: 'bold', color: '#0065D7', textDecoration: 'none' }}>cambios</a> que utilizan y cómo se determinan?
+                What types of health metrics can I track with <a href="#" style={{ fontWeight: 'bold', color: '#0065D7', textDecoration: 'none' }}>DMMS</a>?
             </>
         ),
         answer: (
             <>
-                Solo hacemos remesas de Europa a Latinoamérica (por ahora), no vendemos ni compramos; recibimos Euros y entregamos divisas dependiendo del país de Latinoamérica donde se necesite el dinero.
+                You can track and monitor daily **Blood Glucose Levels**, **Meal/Nutritional Intake** (including carbohydrates, calories, etc.), and **Medication Schedules** (dosage and frequency).
             </>
         ),
         open: true,
@@ -52,76 +55,78 @@ function FAQs({ screenHeight }) {
     {
         question: (
             <>
-                ¿Cuáles son las tarifas y comisiones asociadas a las transacciones?
+                How does the system calculate nutrition and food data?
             </>
         ),
-        answer: "Las comisiones están incluidas en la tasa que proporcionamos; por ejemplo, si la tasa de Europa a Venezuela es 39.05, se multiplica la cantidad de euros por la tasa y el resultado son los bolívares a recibir.",
+        answer: "DMMS integrates with the **Nutritionix API** to access a vast database of food items and calculate their nutritional content, which is essential for accurate carbohydrate tracking.",
         open: false,
     },
     {
         question: (
             <>
-                ¿Cuáles son los métodos de pago aceptados?
+                Can my doctor access my logs and reports?
             </>
         ),
-        answer: "**R:** Por ahora solo aceptamos transferencias SEPA (transferencias europeas). En el futuro, recibiremos efectivo, pero actualmente no contamos con la logística en Madrid.",
+        answer: "Yes. The system is designed to **generate reports and graphs for doctors** to observe trends. Patients can securely share their generated health reports and data insights with their healthcare providers.",
         open: false,
     },
     {
-        question: "¿Cuánto tiempo tardan las transacciones en procesarse?",
-        answer: "Aproximadamente entre 5 y 10 minutos.",
-        open: false,
-    },
-    {
-        question: (
-            <>
-                ¿Puedo cancelar o modificar una transacción una vez iniciada?
-            </>
-        ),
-        answer: "No hacemos reembolsos. Debes estar seguro de hacer la remesa y la cantidad exacta para evitar inconvenientes. La única modificación posible es enviar el resto del dinero para completar la divisa en el país de destino si faltó alguna cantidad, pero no hacemos devoluciones.",
+        question: "How do I receive reminders for medication or sugar checks?",
+        answer: "The system provides automated **alerts and reminders** for medicine intake and sugar level checks. You can set custom schedules for your medications and glucose checks within the application.",
         open: false,
     },
     {
         question: (
             <>
-                ¿Ofrecen algún tipo de seguro o garantía para las transacciones?
+                What happens if my glucose reading is abnormal?
             </>
         ),
-        answer: "Hay que tener en cuenta que los bancos a veces tienen demoras y errores en el sistema. Entregamos la divisa en el país de destino cuando tengamos el dinero en nuestra cuenta; una vez recibido el monto exacto, la operación está 100% segura.",
+        answer: "DMMS is designed to **provide alerts** for abnormal readings. If a reading falls outside your personalized target range, the system will immediately notify you, allowing for timely action.",
         open: false,
     },
     {
         question: (
             <>
-                ¿Cuáles son los requisitos para identificación y verificación de clientes?
+                What technology is used for building DMMS?
             </>
         ),
-        answer: "Montos menores a 200€ no requieren verificación. Para montos mayores a 200€, debemos validar la identidad del titular con su documento mediante una selfie o videollamada con nuestro equipo de soporte.",
+        answer: "The project uses **React.js** for the frontend, and a **PHP (Laravel) or Node.js** backend, with **MySQL / MongoDB** for the database. We also rely on the Nutritionix API for food data.",
+        open: false,
+    },
+    {
+        question: (
+            <>
+                Is the system only for managing Type 2 Diabetes?
+            </>
+        ),
+        answer: "No. While it is highly effective for Type 2 management, the system's core features—glucose logging, carb tracking, and medication reminders—are beneficial for **all types of diabetes** (Type 1, Type 2, Gestational).",
         open: false,
     },
     ])
 
 
     return (
-        <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative', marginTop: '2rem' }}>
-            <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '-7%', lg: '-7%', md: '-7%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
+        <Box id="faqs" sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative', paddingTop: '6rem' }}>
+            {/* Decorative Element */}
+            <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '7%', lg: '7%', md: '-7%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
             </Box>
 
             <Box sx={{ width: '85%', display: 'flex', flexDirection: { xl: 'row', lg: 'row', md: 'row', sm: 'column', xs: 'column' }, padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', gap: '1.5rem' }}>
+                
+                {/* Left Column: Title and Description */}
                 <Box sx={{ width: { xl: '35%', lg: '35%', md: '35%', sm: '100%', xs: '100%' }, display: 'flex', flexDirection: 'column', gap: '1.5rem', background: { xl: 'none', lg: 'none', md: 'none', sm: 'none', xs: 'none', borderRadius: '0px' } }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '35px', fontWeight: 'bolder' }}>Preguntas<br /><span style={{ color: '#0065D7', fontSize: '35px', }}> Frecuentes</span> </Typography>
-                    <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: '35px', fontWeight: 'bolder' }}>Frequently<br /><span style={{ color: '#0065D7', fontSize: '35px', }}> Asked Questions</span> </Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Find quick answers to common questions about tracking, data security, and the core features of the Diabetes Management and Monitoring System (DMMS).</Typography>
                 </Box>
 
+                {/* Right Column: FAQ Accordions */}
                 <Box sx={{ width: { xl: '63%', lg: '63%', md: '63%', sm: '100%', xs: '100%' }, display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                     {
                         Array.isArray(faq) && faq.length &&
                         faq.map((item, index) => {
-                            return <QuestionAsnwers faq={faq} item={item} index={index} setFaq={setFaq} />
+                            return <QuestionAsnwers key={index} faq={faq} item={item} index={index} setFaq={setFaq} />
                         })
                     }
-
-
                 </Box>
 
             </Box>

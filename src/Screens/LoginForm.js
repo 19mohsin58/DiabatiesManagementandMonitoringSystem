@@ -60,6 +60,18 @@ function LoginForm({ screenHeight, setUser, screenSize }) {
 
     const navigate = useNavigate()
 
+    const handleSignIn = () => {
+        // Placeholder logic for sign-in
+        // In the Spring Boot backend, this would be a POST request to /api/auth/login
+        console.log("Attempting to sign in user...");
+        
+        // Assuming successful sign-in
+        // This is where you would get user data and check their role (Patient or Doctor)
+        setUser(true); 
+        navigate('/dashboard'); // Navigate to a central dashboard after successful sign-in
+    };
+
+
     return (
         <Box sx={{ width: '100%', display: 'flex', flexDirection: { xl: 'row', lg: 'row', md: 'row', sm: 'column-reverse', xs: 'column-reverse' } }}>
             <Box sx={{ width: { xl: '65%', lg: '65%', md: '60%', sm: '100%', xs: '100%' }, paddingTop: { xl: '9rem', lg: '8rem', md: '7rem', sm: '3.5rem', xs: '3.5rem' } }}>
@@ -67,32 +79,32 @@ function LoginForm({ screenHeight, setUser, screenSize }) {
 
 
                     <Box sx={{ width: '76.4%', }} >
-                        <Typography sx={{ color: '#001B58', fontSize: { xl: '30px', lg: '28px', md: '25px', sm: '25px', xs: '25px' }, marginBottom: '8px', fontWeight: 'bold' }}>Sign In</Typography>
-                        <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: { xl: '30px', lg: '28px', md: '25px', sm: '25px', xs: '25px' }, marginBottom: '8px', fontWeight: 'bold' }}>Access Your DMMS Account</Typography>
+                        <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '14px', xs: '14px' } }}>Sign in to start logging your sugar levels, track your meals, and monitor your health reports.</Typography>
                     </Box>
 
                     <Box sx={{ width: '76.4%', display: 'flex', flexDirection: 'column', gap: '15px' }}>
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '5px' }}>
                             <Typography sx={{ fontWeight: 'bold', color: '#001B58', marginLeft: '5px' }}>
-                                Correo
+                                Email
                             </Typography>
-                            <TextField type="email" placeholder="example@email.com" sx={{ width: '100%' }} />
+                            <TextField type="email" placeholder="example@dmms.com" sx={{ width: '100%' }} />
                         </Box>
 
                         <Box sx={{ display: 'flex', flexDirection: 'column', gap: '5px' }}>
                             <Typography sx={{ fontWeight: 'bold', color: '#001B58', marginLeft: '5px' }}>
-                                Contraseña
+                                Password
                             </Typography>
                             <TextField type="password" placeholder="Password" sx={{ width: '100%' }} />
                         </Box>
 
                         <Box sx={{ width: '100%', display: 'flex', justifyContent: 'end' }}>
-                            <Typography sx={{}}><Link style={{ textDecoration: 'none', color: '#0065D7' }} to={'/ForgotPassword'}>Forgot Password</Link></Typography>
+                            <Typography sx={{}}><Link style={{ textDecoration: 'none', color: '#0065D7' }} to={'/ForgotPassword'}>Forgot Password?</Link></Typography>
                         </Box>
 
 
                         <Box sx={{ width: '100%', display: 'flex', alignItems: 'center', gap: '10px' }}>
-                            <AntSwitch defaultChecked inputProps={{ 'aria-label': 'ant design' }} />
+                            <AntSwitch checked={checked} onChange={handleChange} inputProps={{ 'aria-label': 'remember login state' }} />
                             <p style={{ color: '#0065D7', fontFamily: 'sans-serif' }}>
                                 Keep me logged in.
                             </p>
@@ -101,11 +113,7 @@ function LoginForm({ screenHeight, setUser, screenSize }) {
 
                         <Box>
                             <button
-                                onClick={() => {
-
-                                    setUser(true)
-                                    navigate('/User_Start')
-                                }}
+                                onClick={handleSignIn}
                                 style={{
                                     width: '100%',
                                     borderRadius: '25px',
@@ -120,7 +128,7 @@ function LoginForm({ screenHeight, setUser, screenSize }) {
                         </Box>
 
                         <Box sx={{ width: '100%', textAlign: 'center' }}>
-                            <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '14px', xs: '14px' } }}> Don't Have an Account yet? <Link to={'/Signup'} style={{ color: '#0065D7', textDecoration: 'none' }}>Open an Account</Link>.</Typography>
+                            <Typography sx={{ color: '#001B58', fontSize: { xl: '16px', lg: '15px', md: '15.5px', sm: '14px', xs: '14px' } }}> Don't Have an Account yet? <Link to={'/Signup'} style={{ color: '#0065D7', textDecoration: 'none' }}>Sign Up Now</Link>.</Typography>
                         </Box>
                     </Box>
 

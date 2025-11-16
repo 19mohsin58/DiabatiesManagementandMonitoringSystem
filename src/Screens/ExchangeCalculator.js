@@ -1,238 +1,170 @@
-import { Autocomplete, Box, Button, Container, Grid, InputAdornment, TextField, Typography } from "@mui/material";
+import { Autocomplete, Box, Button, TextField, Typography } from "@mui/material";
 import React, { useState } from "react";
-import { ArrowDownwardOutlined, KeyboardArrowDownOutlined, Mail, NotificationAdd, Notifications, Person, ReportOutlined, SyncAltRounded } from "@mui/icons-material";
-import Avatar from '@mui/material/Avatar';
+import { Notifications, ReportOutlined, AccessTime, StickyNote2 } from "@mui/icons-material"; // Imported relevant icons
+import Avatar from '@mui/material/Avatar'; // Kept Avatar import, though not used, in case you need it later.
 
+function GlucoseLogForm({ screenSize }) {
+    // Dummy options for demonstration
+    const readingTypes = ['Fasting', 'Before Meal', '1 Hour After Meal', '2 Hours After Meal', 'Before Bed'];
+    const glucoseUnits = ['mg/dL', 'mmol/L'];
 
-
-
-function ExchangeCalculator({ screenSize }) {
     return (
-        <Box sx={{ width: '100%', background: '#fff', display: 'flex', flexDirection: 'column', gap: '1rem', position: 'relative',marginTop:'2rem' }}>
-             <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '-3%', lg: '-3%', md: '-3%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }}>
-             </Box>
+        <Box
+            id="features"
+            sx={{
+                width: '100%',
+                background: '#fff',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '1rem',
+                position: 'relative',
+                paddingTop: '5rem'
+            }}
+        >
+            {/* Decorative Element */}
+            <Box sx={{ width: '180px', height: '180px', position: 'absolute', top: { xl: '8%', lg: '8%', md: '-3%', sm: '0%', xs: '0%' }, left: { xl: '6%', lg: '6%', md: '6%', sm: '3%', xs: '3%' }, backgroundColor: '#0065D7', borderRadius: '50%', opacity: '0.1', zIndex: 1 }} />
 
-            <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem' }}>
+            {/* Main Form Content */}
+            <Box sx={{ width: '85%', display: 'flex', flexDirection: 'column', padding: '1rem 1rem', borderRadius: '7px', justifyContent: 'space-between', margin: '0 auto', alignItems: 'center', gap: '1.5rem', zIndex: 2 }}>
+
+                {/* Title and Description */}
                 <Box sx={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
-                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>Calcula tus Tasas</Typography>
-                    {/* <Typography sx={{ color: '#0065D7', fontSize: '30px', fontWeight: 'bolder' }}>Money</Typography> */}
-                    <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>Simple Transfers, payment for utilities, functional statement and card settings for which you used to have to go to the bank branch.</Typography>
-
+                    <Typography sx={{ color: '#001B58', fontSize: '30px', fontWeight: 'bolder' }}>Record Your Blood Sugar 🩸</Typography>
+                    <Typography sx={{ color: '#001B58', fontSize: { xl: '15px', lg: '14px', md: '13.5px', sm: '14px', xs: '14px' } }}>
+                        Enter your current glucose reading, select the reading context, and add any important notes for your health records.
+                    </Typography>
                 </Box>
 
                 <Box sx={{ width: '100%', display: 'flex', flexDirection: "column", gap: '1rem', alignItems: 'center', marginTop: '1rem' }}>
-                    <Box sx={{ width: '100%', display: 'flex', flexDirection: { xl: 'row', lg: 'row', md: 'row', sm: 'column', xs: 'column' }, justifyContent: 'space-between', alignItems: 'center', gap: '1.5rem', }}>
 
+                    {/* INPUT ROW 1: Reading Type & Unit */}
+                    <Box sx={{ width: '100%', display: 'flex', flexDirection: { xl: 'row', lg: 'row', md: 'row', sm: 'column', xs: 'column' }, justifyContent: 'space-between', alignItems: 'center', gap: '1.5rem' }}>
+
+                        {/* INPUT 1: Reading Type Selector */}
                         <Box sx={{ width: screenSize > 900 ? '47%' : '100%', display: 'flex', flexDirection: "column", alignItems: screenSize > 900 ? 'flex-end' : 'center', gap: '1rem' }}>
+                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: '100%', textAlign: screenSize > 900 ? 'left' : 'center' }}>Reading Context:</Typography>
                             <Autocomplete
-                                id="company"
-                                options={['Euoros', 'Dollars',]}
-                                value={'Euoros'}
+                                id="reading-type"
+                                options={readingTypes}
+                                defaultValue={readingTypes[0]}
                                 includeInputInList
                                 getOptionLabel={(option) => option}
-                                sx={{ width: { xl: '35%', lg: '35%', md: '35%', sm: '40%', xs: '55%' } }}
+                                sx={{ width: '100%' }} // Use full width for clarity
                                 renderInput={(params) => (
                                     <TextField
                                         {...params}
+                                        label="Select Type"
                                         variant="outlined"
-                                        sx={{
-                                            paddingRight: '5px',
-
-                                            '& .MuiOutlinedInput-root': {
-                                                height: "60px",
-                                                display: 'flex',
-                                                paddingRight: screenSize < 900 && '8px!important',
-                                                flexDirection: screenSize < 900 && 'row-reverse',
-
-                                                '& fieldset': {
-                                                    borderWidth: '1px',
-                                                    borderRadius: '10px',
-                                                },
-                                                '& .MuiSvgIcon-root': {
-                                                    display: 'none'
-                                                },
-                                                '& .MuiSvgIcon-root[data-testid="KeyboardArrowDownOutlinedIcon"]': {
-                                                    display: 'block'
-                                                },
-                                                '& input': {
-                                                    color: "#0065D7",
-                                                    textAlign: screenSize > 900 && 'right', // Align text to the right
-                                                    flex: screenSize > 900 && 1, // Ensure input takes up remaining space
-                                                },
-                                                '&.Mui-focused fieldset': {
-                                                    borderColor: '#001B58',
-                                                },
-                                            }
-                                        }}
                                         InputProps={{
                                             ...params.InputProps,
-                                            startAdornment: (<InputAdornment position={screenSize > 900 ? "start" : "end"}>  <KeyboardArrowDownOutlined />
-
-                                            </InputAdornment>),
-                                            disableUnderline: true
+                                            // InputAdornment for Icon
+                                            startAdornment: (<Notifications position="start" sx={{ color: '#0065D7' }} />),
                                         }}
                                     />
                                 )}
                             />
-
-                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: screenSize < 900 ? '100%' : 'auto' }}>¿Cuántos <a style={{ textDecoration: 'none', color: "#0065D7" }}>Euros</a> quieres mandar?</Typography>
-                            {
-                                screenSize < 900 &&
-
-                                <TextField type="number" placeholder="Amount in Euros" sx={{
-                                    width: '100%',
-                                    '& .MuiOutlinedInput-root': {
-                                        height: "60px",
-                                        '& fieldset': {
-                                            borderWidth: '1px',
-                                            borderRadius: '10px',
-                                        },
-                                        '& input': {
-
-                                        },
-                                        '&.Mui-focused fieldset': {
-                                            borderColor: '#001B58',
-                                        },
-                                    }
-
-                                }}
-
-                                />
-                            }
                         </Box>
-                        {
-                            screenSize > 900 && <Box sx={{ width: '2px', background: '#0065D7', height: '100px' }} >
 
-                            </Box>
-                        }
-                        {screenSize < 900 && <SyncAltRounded sx={{ color: '#0065D7', transform: 'rotate(90deg) ' }} />}
+                        {/* Separator (Vertical for Desktop, Sync Icon for Mobile) */}
+                        {screenSize > 900 && <Box sx={{ width: '2px', background: '#0065D7', height: '100px' }} />}
+                        {screenSize < 900 && <Notifications sx={{ color: '#0065D7', transform: 'rotate(0deg)' }} />}
 
 
-                        <Box sx={{ width: screenSize > 900 ? '47%' : '100%', display: 'flex', flexDirection: "column", alignItems: screenSize > 900 ? '' : 'center', gap: '1rem' }}>
+                        {/* INPUT 2: Unit Selector */}
+                        <Box sx={{ width: screenSize > 900 ? '47%' : '100%', display: 'flex', flexDirection: "column", alignItems: screenSize > 900 ? 'flex-start' : 'center', gap: '1rem' }}>
+                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: '100%', textAlign: screenSize > 900 ? 'left' : 'center' }}>Unit of Measure:</Typography>
                             <Autocomplete
-                                id="company"
-                                options={['Bolivars', 'Dollars',]}
-                                value={'Bolivars'}
+                                id="glucose-unit"
+                                options={glucoseUnits}
+                                defaultValue={glucoseUnits[0]}
                                 includeInputInList
                                 getOptionLabel={(option) => option}
-                                sx={{ width: { xl: '35%', lg: '35%', md: '35%', sm: '40%', xs: '55%' } }}
+                                sx={{ width: '100%' }} // Use full width for clarity
                                 renderInput={(params) => (
                                     <TextField
                                         {...params}
+                                        label="Select Unit"
                                         variant="outlined"
-                                        sx={{
-                                            paddingRight: '5px',
-                                            '& .MuiOutlinedInput-root': {
-                                                height: "60px",
-                                                display: 'flex',
-                                                paddingRight: '8px!important',
-                                                flexDirection: 'row-reverse',
-                                                '& fieldset': {
-                                                    borderWidth: '1px',
-                                                    borderRadius: '10px',
-                                                },
-                                                '& .MuiSvgIcon-root': {
-                                                    display: 'none'
-                                                },
-                                                '& .MuiSvgIcon-root[data-testid="KeyboardArrowDownOutlinedIcon"]': {
-                                                    display: 'block'
-                                                },
-                                                '& input': {
-                                                    color: "#0065D7",
-
-                                                },
-                                                '&.Mui-focused fieldset': {
-                                                    borderColor: '#001B58',
-                                                },
-                                            }
-                                        }}
                                         InputProps={{
                                             ...params.InputProps,
-                                            startAdornment: (<InputAdornment position="end">  <KeyboardArrowDownOutlined />
-
-                                            </InputAdornment>),
-                                            disableUnderline: true
+                                            startAdornment: (<ReportOutlined position="start" sx={{ color: '#0065D7' }} />),
                                         }}
-
-
                                     />
                                 )}
                             />
-                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: screenSize < 900 ? '100%' : 'auto' }}>¿Cuántos <a style={{ textDecoration: 'none', color: "#0065D7" }}>Bollivars</a> recibiré?</Typography>
                         </Box>
-
                     </Box>
 
+                    {/* INPUT ROW 2: Glucose Value & Notes/Time */}
+                    <Box sx={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexDirection: { xl: 'row', lg: 'row', md: 'row', sm: 'column', xs: 'column' }, gap: '1.5rem' }}>
 
-
-                    <Box sx={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-
-                        {
-                            screenSize > 900 && <TextField type="text" placeholder="Amount in Euros" sx={{
-                                width: '47%',
-                                '& .MuiOutlinedInput-root': {
-                                    height: "60px",
-                                    '& fieldset': {
-                                        borderWidth: '1px',
-                                        borderRadius: '10px',
-                                    },
-                                    '& input': {
-
-                                    },
-                                    '&.Mui-focused fieldset': {
-                                        borderColor: '#001B58',
-                                    },
-                                }
-
-                            }}
+                        {/* INPUT 3: Glucose Reading Value */}
+                        <Box sx={{ width: screenSize > 900 ? '47%' : '100%', display: 'flex', flexDirection: "column", alignItems: screenSize > 900 ? 'flex-end' : 'center', gap: '1rem' }}>
+                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: '100%', textAlign: screenSize > 900 ? 'left' : 'center' }}>Your Reading (Value):</Typography>
+                            <TextField
+                                type="number"
+                                placeholder="Enter Glucose Value"
                                 InputProps={{
-                                    sx: {
-                                        display: 'flex',
-                                        flexDirection: 'row-reverse',
-                                        alignItems: 'center',
-                                        '& input': {
-                                            textAlign: 'right', // Align text to the right
-                                            flex: 1, // Ensure input takes up remaining space
-                                        },
-                                    },
+                                    startAdornment: (<Typography position="start" sx={{ color: '#0065D7', fontWeight: 'bold' }}>VALUE</Typography>),
                                 }}
+                                sx={{ width: '100%' }}
                             />
-                        }
+                        </Box>
 
+                        {/* Separator (Desktop) */}
+                        {screenSize > 900 && <Box sx={{ width: '2px', background: '#0065D7', height: '100px' }} />}
 
-                        {screenSize > 900 && <SyncAltRounded sx={{ color: '#0065D7' }} />}
-
-                        <TextField type="text" placeholder="Amount in Bollivars" sx={{
-                            width: screenSize > 900 ? '47%' : '100%',
-                            '& .MuiOutlinedInput-root': {
-                                height: "60px",
-                                '& fieldset': {
-                                    borderWidth: '1px',
-                                    borderRadius: '10px',
-                                },
-                                '& input': {
-
-                                },
-                                '&.Mui-focused fieldset': {
-                                    borderColor: '#001B58',
-                                },
-                            }
-                        }} />
-
+                        {/* INPUT 4: Notes/Time Field */}
+                        <Box sx={{ width: screenSize > 900 ? '47%' : '100%', display: 'flex', flexDirection: "column", alignItems: screenSize > 900 ? 'flex-start' : 'center', gap: '1rem' }}>
+                            <Typography sx={{ color: '#001B58', fontWeight: 'bold', width: '100%', textAlign: screenSize > 900 ? 'left' : 'center' }}>Notes / Time:</Typography>
+                            <TextField
+                                type="text"
+                                placeholder="e.g., Feeling stressed, 10:30 AM"
+                                InputProps={{
+                                    startAdornment: (<StickyNote2 position="start" sx={{ color: '#0065D7' }} />),
+                                }}
+                                sx={{ width: '100%' }}
+                            />
+                        </Box>
                     </Box>
 
-                    <Box sx={{ width: '100%', display: 'flex', flexDirection: "column", alignItems: 'center', gap: '1rem' }}>
-                        <button style={{ width: screenSize > 900 ? '50%' : '70%', padding: '15px 2px', border: 'none', background: '#0065D7', color: '#fff', borderRadius: '20px', cursor: 'pointer' }}>Transferir Ahora</button>
-                        <Box sx={{ width: {xl:'16%', lg:'20%', md:'25%', sm:'35%', xs:'50%'}, background: '#e8f1fa', borderRadius: '5px', display: 'flex', flexDirection: "column", alignItems: 'center', padding: '1rem 0px' }} >
-                            <Typography sx={{ fontWeight: 'bold', color: '#001B58', fontSize: '16px' }}>Tasa de Hoy</Typography>
-                            <Typography sx={{ color: '#0065D7', fontWeight: 'bold', fontSize: '17px' }}>40.00 Bolivars</Typography>
+                    {/* Action Button and Status */}
+                    <Box sx={{ width: '100%', display: 'flex', flexDirection: "column", alignItems: 'center', gap: '1rem', marginTop: '2rem' }}>
+                        <button
+                            style={{
+                                width: screenSize > 900 ? '50%' : '70%',
+                                padding: '15px 2px',
+                                border: 'none',
+                                background: '#0065D7',
+                                color: '#fff',
+                                borderRadius: '20px',
+                                cursor: 'pointer',
+                                fontWeight: 'bold'
+                            }}
+                        >
+                            Log Reading
+                        </button>
+
+                        {/* Status/Reminder Box */}
+                        <Box sx={{
+                            width: { xl: '30%', lg: '35%', md: '40%', sm: '50%', xs: '70%' },
+                            background: '#e8f1fa',
+                            borderRadius: '5px',
+                            display: 'flex',
+                            flexDirection: "column",
+                            alignItems: 'center',
+                            padding: '1rem 0px'
+                        }}>
+                            <Typography sx={{ fontWeight: 'bold', color: '#001B58', fontSize: '16px' }}>Next Check Reminder</Typography>
+                            <Typography sx={{ color: '#0065D7', fontWeight: 'bold', fontSize: '17px', display: 'flex', alignItems: 'center', gap: '5px' }}>
+                                <AccessTime /> 10:00 AM (Before Lunch)
+                            </Typography>
                         </Box>
                     </Box>
                 </Box>
             </Box>
-
         </Box>
-    )
+    );
 }
 
-export default ExchangeCalculator;
+export default GlucoseLogForm;
