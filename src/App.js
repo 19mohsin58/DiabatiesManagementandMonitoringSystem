@@ -30,7 +30,7 @@ function App() {
     <Router>
       {
         user ? 
-        <Dashboard screenSize={screenSize} screenHeight={screenHeight} />
+        <Dashboard screenSize={screenSize} screenHeight={screenHeight} setUser={setUser} />
         :
         <InnerApp screenHeight={screenHeight} setScreenHeight={setScreenHeight} setUser={setUser} screenSize={screenSize} />
       }
